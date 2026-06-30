@@ -490,8 +490,8 @@ document.addEventListener('DOMContentLoaded', () => {
             formFeedback.classList.remove('success', 'error');
             formFeedback.textContent = '';
             
-            // Send real AJAX request to FormSubmit
-            fetch('https://formsubmit.co/ajax/joelsonvieira@workdrill.com.br', {
+            // Send real AJAX request to FormSubmit with Token
+            fetch('https://formsubmit.co/ajax/3a08a490e9b8f6b673f6cb8df121b3c6', {
                 method: 'POST',
                 headers: {
                     'Accept': 'application/json'
@@ -515,7 +515,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 } else if (data.message && data.message.includes('needs Activation')) {
                     contactForm.reset();
                     formFeedback.classList.add('success');
-                    formFeedback.textContent = 'AVISO INTERNO: O formulário foi conectado! Um e-mail de ativação foi enviado para a caixa de entrada (joelsonvieira...). É necessário clicar em "Activate Form" lá para receber mensagens.';
+                    formFeedback.textContent = 'AVISO: Por segurança, o sistema antispam foi atualizado. Um novo e-mail de ativação foi enviado para a caixa de entrada (joelsonvieira...). Clique no botão "Activate Form" no novo e-mail recebido agora.';
                 } else {
                     console.error('FormSubmit error data:', data);
                     throw new Error(data.message || 'Erro no envio.');
