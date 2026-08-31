@@ -277,11 +277,10 @@ a {
 }
 
 .loader-logo {
-    width: 150px;
-    height: 80px;
-    margin-bottom: 2rem;
-    filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.6));
-    animation: floatLogo 4s ease-in-out infinite;
+    width: 160px;
+    height: auto;
+    margin-bottom: 2.5rem;
+    filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.8));
 }
 
 @keyframes floatLogo {

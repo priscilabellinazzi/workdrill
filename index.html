@@ -42,22 +42,39 @@
     <!-- PRELOADER -->
     <div id="preloader">
         <div class="preloader-content">
-            <!-- Animated SVG Logo -->
-            <svg class="loader-logo" viewBox="0 0 160 80" xmlns="http://www.w3.org/2000/svg">
+            <!-- WD Geometric Monogram (Design Aprovado pelo Cliente) -->
+            <svg class="loader-logo" viewBox="0 0 140 90" xmlns="http://www.w3.org/2000/svg">
                 <defs>
-                    <linearGradient id="wd-green" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="var(--color-accent)"/>
-                        <stop offset="100%" stop-color="var(--color-primary)"/>
-                    </linearGradient>
-                    <linearGradient id="wd-silver" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#ffffff"/>
+                    <linearGradient id="silver-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#e8e8e8"/>
+                        <stop offset="50%" stop-color="#ffffff"/>
                         <stop offset="100%" stop-color="#94a3b8"/>
                     </linearGradient>
+                    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#c8a870"/>
+                        <stop offset="100%" stop-color="#a0845a"/>
+                    </linearGradient>
+                    <!-- Mascara para cortar o acento diagonal -->
+                    <clipPath id="accent-clip">
+                        <polygon points="52,0 60,0 60,90 52,90"/>
+                    </clipPath>
                 </defs>
-                <g transform="skewX(-15) translate(30, 0)">
-                    <text x="0" y="65" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="70" fill="url(#wd-silver)">W</text>
-                    <text x="58" y="65" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="70" fill="url(#wd-green)" filter="drop-shadow(-3px 0px 2px rgba(0,0,0,0.5))">D</text>
-                </g>
+
+                <!-- W: perna esquerda -->
+                <polygon points="10,5  22,5  38,70  26,70" fill="url(#silver-grad)"/>
+                <!-- W: perna direita (espelhada, formando o V central) -->
+                <polygon points="34,5  46,5  62,70  50,70" fill="url(#silver-grad)"/>
+                <!-- Acento diagonal dourado (corta o centro do W) -->
+                <polygon points="44,5 56,5 62,70 50,70" fill="url(#accent-grad)" clip-path="url(#accent-clip)"/>
+
+                <!-- D: coluna vertical esquerda -->
+                <rect x="68" y="5" width="10" height="65" rx="1" fill="url(#silver-grad)"/>
+                <!-- D: barra topo -->
+                <rect x="68" y="5" width="42" height="10" rx="1" fill="url(#silver-grad)"/>
+                <!-- D: barra base -->
+                <rect x="68" y="60" width="42" height="10" rx="1" fill="url(#silver-grad)"/>
+                <!-- D: coluna vertical direita -->
+                <rect x="100" y="5" width="10" height="65" rx="1" fill="url(#silver-grad)"/>
             </svg>
             <div class="loader-brand">WORKDRILL</div>
             <div class="loader-subtitle">SOLUÇÕES EM PERFURAÇÃO</div>
@@ -70,11 +87,26 @@
     <header class="main-header">
         <div class="header-container">
             <a href="#home" class="brand-logo">
-                <svg class="logo-icon" viewBox="0 0 160 80" xmlns="http://www.w3.org/2000/svg">
-                    <g transform="skewX(-15) translate(30, 0)">
-                        <text x="0" y="65" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="70" fill="var(--color-text-main)">W</text>
-                        <text x="58" y="65" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="70" fill="var(--color-primary)">D</text>
-                    </g>
+                <svg class="logo-icon" viewBox="0 0 140 90" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="silver-nav" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#e8e8e8"/>
+                            <stop offset="50%" stop-color="#ffffff"/>
+                            <stop offset="100%" stop-color="#94a3b8"/>
+                        </linearGradient>
+                        <clipPath id="accent-clip-nav">
+                            <polygon points="52,0 60,0 60,90 52,90"/>
+                        </clipPath>
+                    </defs>
+                    <!-- W -->
+                    <polygon points="10,5  22,5  38,70  26,70" fill="url(#silver-nav)"/>
+                    <polygon points="34,5  46,5  62,70  50,70" fill="url(#silver-nav)"/>
+                    <polygon points="44,5 56,5 62,70 50,70" fill="var(--color-primary)" clip-path="url(#accent-clip-nav)"/>
+                    <!-- D -->
+                    <rect x="68" y="5" width="10" height="65" rx="1" fill="url(#silver-nav)"/>
+                    <rect x="68" y="5" width="42" height="10" rx="1" fill="url(#silver-nav)"/>
+                    <rect x="68" y="60" width="42" height="10" rx="1" fill="url(#silver-nav)"/>
+                    <rect x="100" y="5" width="10" height="65" rx="1" fill="url(#silver-nav)"/>
                 </svg>
                 <span class="brand-text">WORKDRILL</span>
             </a>
