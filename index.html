@@ -42,39 +42,63 @@
     <!-- PRELOADER -->
     <div id="preloader">
         <div class="preloader-content">
-            <!-- WD Geometric Monogram (Design Aprovado pelo Cliente) -->
-            <svg class="loader-logo" viewBox="0 0 140 90" xmlns="http://www.w3.org/2000/svg">
+            <!-- WD Monogram – Design Aprovado -->
+            <svg class="loader-logo" viewBox="0 0 100 72" xmlns="http://www.w3.org/2000/svg">
                 <defs>
-                    <linearGradient id="silver-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-                        <stop offset="0%" stop-color="#e8e8e8"/>
-                        <stop offset="50%" stop-color="#ffffff"/>
-                        <stop offset="100%" stop-color="#94a3b8"/>
+                    <!-- Degradê prata/branco (de cima para baixo) -->
+                    <linearGradient id="lg-silver" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+                        <stop offset="0%"   stop-color="#f5f5f5"/>
+                        <stop offset="45%"  stop-color="#ffffff"/>
+                        <stop offset="100%" stop-color="#8a9aaa"/>
                     </linearGradient>
-                    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="0%" y2="100%">
-                        <stop offset="0%" stop-color="#c8a870"/>
-                        <stop offset="100%" stop-color="#a0845a"/>
+                    <!-- Degradê dourado/bege do acento -->
+                    <linearGradient id="lg-accent" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+                        <stop offset="0%"   stop-color="#d4b483"/>
+                        <stop offset="100%" stop-color="#a07840"/>
                     </linearGradient>
-                    <!-- Mascara para cortar o acento diagonal -->
-                    <clipPath id="accent-clip">
-                        <polygon points="52,0 60,0 60,90 52,90"/>
-                    </clipPath>
                 </defs>
 
-                <!-- W: perna esquerda -->
-                <polygon points="10,5  22,5  38,70  26,70" fill="url(#silver-grad)"/>
-                <!-- W: perna direita (espelhada, formando o V central) -->
-                <polygon points="34,5  46,5  62,70  50,70" fill="url(#silver-grad)"/>
-                <!-- Acento diagonal dourado (corta o centro do W) -->
-                <polygon points="44,5 56,5 62,70 50,70" fill="url(#accent-grad)" clip-path="url(#accent-clip)"/>
+                <!--
+                    W = 3 listras paralelas inclinadas (todas direção \)
+                    Deslocamento horizontal base→topo: 10 unidades
+                    Largura de cada listra: 10u (prata) / 4u (dourado)
+                    Alturas: 0 a 72
+                -->
 
-                <!-- D: coluna vertical esquerda -->
-                <rect x="68" y="5" width="10" height="65" rx="1" fill="url(#silver-grad)"/>
-                <!-- D: barra topo -->
-                <rect x="68" y="5" width="42" height="10" rx="1" fill="url(#silver-grad)"/>
-                <!-- D: barra base -->
-                <rect x="68" y="60" width="42" height="10" rx="1" fill="url(#silver-grad)"/>
-                <!-- D: coluna vertical direita -->
-                <rect x="100" y="5" width="10" height="65" rx="1" fill="url(#silver-grad)"/>
+                <!-- Listra 1 – prata esquerda -->
+                <polygon points="2,0  13,0  21,72  10,72"   fill="url(#lg-silver)"/>
+
+                <!-- Listra 2 – acento dourado (fino) -->
+                <polygon points="13,0  17,0  25,72  21,72"  fill="url(#lg-accent)"/>
+
+                <!-- Listra 3 – prata direita -->
+                <polygon points="17,0  28,0  36,72  25,72"  fill="url(#lg-silver)"/>
+
+                <!--
+                    D = letra D arredondada com traços uniformes (evenodd)
+                    Barra esquerda: x 46-55
+                    Curva exterior: de (55,0) até (55,72) via ponto máximo x≈94
+                    Curva interior: de (55,10) até (55,62) via ponto máximo x≈85
+                -->
+                <path
+                    fill="url(#lg-silver)"
+                    fill-rule="evenodd"
+                    d="
+                        M 46,0
+                        L 67,0
+                        Q 97,0 97,36
+                        Q 97,72 67,72
+                        L 46,72
+                        Z
+
+                        M 55,10
+                        L 66,10
+                        Q 87,10 87,36
+                        Q 87,62 66,62
+                        L 55,62
+                        Z
+                    "
+                />
             </svg>
             <div class="loader-brand">WORKDRILL</div>
             <div class="loader-subtitle">SOLUÇÕES EM PERFURAÇÃO</div>
@@ -87,26 +111,22 @@
     <header class="main-header">
         <div class="header-container">
             <a href="#home" class="brand-logo">
-                <svg class="logo-icon" viewBox="0 0 140 90" xmlns="http://www.w3.org/2000/svg">
+                <svg class="logo-icon" viewBox="0 0 100 72" xmlns="http://www.w3.org/2000/svg">
                     <defs>
-                        <linearGradient id="silver-nav" x1="0%" y1="0%" x2="0%" y2="100%">
-                            <stop offset="0%" stop-color="#e8e8e8"/>
-                            <stop offset="50%" stop-color="#ffffff"/>
-                            <stop offset="100%" stop-color="#94a3b8"/>
+                        <linearGradient id="lg-silver-nav" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+                            <stop offset="0%"   stop-color="#f5f5f5"/>
+                            <stop offset="45%"  stop-color="#ffffff"/>
+                            <stop offset="100%" stop-color="#8a9aaa"/>
                         </linearGradient>
-                        <clipPath id="accent-clip-nav">
-                            <polygon points="52,0 60,0 60,90 52,90"/>
-                        </clipPath>
                     </defs>
-                    <!-- W -->
-                    <polygon points="10,5  22,5  38,70  26,70" fill="url(#silver-nav)"/>
-                    <polygon points="34,5  46,5  62,70  50,70" fill="url(#silver-nav)"/>
-                    <polygon points="44,5 56,5 62,70 50,70" fill="var(--color-primary)" clip-path="url(#accent-clip-nav)"/>
-                    <!-- D -->
-                    <rect x="68" y="5" width="10" height="65" rx="1" fill="url(#silver-nav)"/>
-                    <rect x="68" y="5" width="42" height="10" rx="1" fill="url(#silver-nav)"/>
-                    <rect x="68" y="60" width="42" height="10" rx="1" fill="url(#silver-nav)"/>
-                    <rect x="100" y="5" width="10" height="65" rx="1" fill="url(#silver-nav)"/>
+                    <!-- W: 3 listras -->
+                    <polygon points="2,0  13,0  21,72  10,72"  fill="url(#lg-silver-nav)"/>
+                    <polygon points="13,0  17,0  25,72  21,72" fill="var(--color-primary)"/>
+                    <polygon points="17,0  28,0  36,72  25,72" fill="url(#lg-silver-nav)"/>
+                    <!-- D arredondado -->
+                    <path fill="url(#lg-silver-nav)" fill-rule="evenodd"
+                        d="M 46,0 L 67,0 Q 97,0 97,36 Q 97,72 67,72 L 46,72 Z
+                           M 55,10 L 66,10 Q 87,10 87,36 Q 87,62 66,62 L 55,62 Z"/>
                 </svg>
                 <span class="brand-text">WORKDRILL</span>
             </a>
