@@ -256,7 +256,7 @@ a {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: var(--bg-primary);
+    background: radial-gradient(circle at center, var(--bg-secondary) 0%, var(--bg-primary) 100%);
     z-index: 9999;
     display: flex;
     align-items: center;
@@ -279,29 +279,64 @@ a {
 .loader-logo {
     width: 120px;
     height: 120px;
-    color: var(--color-primary);
-    margin-bottom: 1.5rem;
+    margin-bottom: 2rem;
+    filter: drop-shadow(0 0 15px rgba(0, 230, 118, 0.2));
 }
 
-.gear-rotate {
-    transform-origin: 50px 50px;
+/* Modern Logo Animations */
+.ring-outer {
     animation: spin 8s linear infinite;
+    transform-origin: 50px 50px;
 }
 
-.tools-draw path {
-    stroke-dasharray: 100;
-    stroke-dashoffset: 100;
-    animation: drawPath 3s ease-out forwards infinite alternate;
+.ring-inner {
+    animation: spinReverse 12s linear infinite;
+    transform-origin: 50px 50px;
+}
+
+.w-path {
+    stroke-dasharray: 200;
+    stroke-dashoffset: 200;
+    animation: drawPath 3s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
+}
+
+.drill-point {
+    animation: pulsePoint 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+    100% { transform: rotate(-360deg); }
+}
+
+@keyframes drawPath {
+    0% { stroke-dashoffset: 200; }
+    50% { stroke-dashoffset: 0; }
+    100% { stroke-dashoffset: 0; }
+}
+
+@keyframes pulsePoint {
+    0% { opacity: 0.3; transform: scale(0.8) translate(0, 0); }
+    100% { opacity: 1; transform: scale(1.3) translate(0, 0); box-shadow: 0 0 10px #fff; }
 }
 
 .loader-brand {
     font-family: var(--font-headers);
-    font-size: 1.8rem;
+    font-size: 1.6rem;
     font-weight: 700;
-    letter-spacing: 0.3em;
-    color: #ffffff;
-    margin-bottom: 1rem;
-    text-indent: 0.3em;
+    letter-spacing: 0.4em;
+    color: var(--color-text-main);
+    margin-bottom: 1.5rem;
+    text-indent: 0.4em;
+    animation: glowText 3s infinite alternate;
+}
+
+@keyframes glowText {
+    0% { text-shadow: 0 0 10px rgba(0, 230, 118, 0); }
+    100% { text-shadow: 0 0 20px rgba(0, 230, 118, 0.3); }
 }
 
 .loader-bar {
