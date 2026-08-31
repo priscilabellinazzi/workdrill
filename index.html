@@ -42,21 +42,51 @@
     <!-- PRELOADER -->
     <div id="preloader">
         <div class="preloader-content">
-            <div class="loader-brand-text">
-                <span style="color: var(--color-primary);">WORK</span>DRILL
-            </div>
-            <div class="loader-subtitle">ENGENHARIA DE REDES SUBTERRÂNEAS</div>
-            <div class="loader-bar-modern">
-                <div class="loader-progress-modern"></div>
-            </div>
+            <!-- Animated SVG Logo -->
+            <svg class="loader-logo" viewBox="0 0 150 80" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="wd-green" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="var(--color-accent)"/>
+                        <stop offset="100%" stop-color="var(--color-primary)"/>
+                    </linearGradient>
+                    <linearGradient id="wd-silver" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="100%" stop-color="#94a3b8"/>
+                    </linearGradient>
+                    <clipPath id="cut-horizontal">
+                        <rect x="0" y="15" width="150" height="50" />
+                    </clipPath>
+                </defs>
+                <g clip-path="url(#cut-horizontal)">
+                    <path d="M 12,0 L 35,80 L 53,25" fill="none" stroke="url(#wd-silver)" stroke-width="16" stroke-linejoin="miter" stroke-miterlimit="4"/>
+                    <polygon points="46,15 62,15 72,50 56,50" fill="url(#wd-green)"/>
+                    <path d="M 68,80 L 88,0 L 98,0 C 130,0 120,80 68,80 Z" fill="none" stroke="url(#wd-silver)" stroke-width="16" stroke-linejoin="miter" stroke-miterlimit="4"/>
+                </g>
+            </svg>
+            <div class="loader-brand">WORKDRILL</div>
+            <div class="loader-subtitle">SOLUÇÕES EM PERFURAÇÃO</div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+            <div class="loader-text">CARREGANDO...</div>
         </div>
     </div>
 
     <!-- HEADER & NAVIGATION -->
     <header class="main-header">
         <div class="header-container">
-            <a href="#home" class="brand-logo typographic-logo">
-                <span style="color: var(--color-primary);">WORK</span><span style="color: var(--color-text-main);">DRILL</span>
+            <a href="#home" class="brand-logo">
+                <svg class="logo-icon" viewBox="0 0 150 80" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <clipPath id="cut-horizontal-small">
+                            <rect x="0" y="15" width="150" height="50" />
+                        </clipPath>
+                    </defs>
+                    <g clip-path="url(#cut-horizontal-small)">
+                        <path d="M 12,0 L 35,80 L 53,25" fill="none" stroke="var(--color-text-main)" stroke-width="16" stroke-linejoin="miter" stroke-miterlimit="4"/>
+                        <polygon points="46,15 62,15 72,50 56,50" fill="var(--color-primary)"/>
+                        <path d="M 68,80 L 88,0 L 98,0 C 130,0 120,80 68,80 Z" fill="none" stroke="var(--color-text-main)" stroke-width="16" stroke-linejoin="miter" stroke-miterlimit="4"/>
+                    </g>
+                </svg>
+                <span class="brand-text">WORKDRILL</span>
             </a>
             
             <nav class="nav-menu" id="navMenu">
