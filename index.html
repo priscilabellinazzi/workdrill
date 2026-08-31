@@ -44,22 +44,10 @@
         <div class="preloader-content">
             <!-- Animated SVG Logo -->
             <svg class="loader-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <linearGradient id="neonGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="var(--color-primary)"/>
-                        <stop offset="100%" stop-color="var(--color-accent)"/>
-                    </linearGradient>
-                </defs>
-                
-                <!-- Outer Rings (Radar/Scanning) -->
-                <circle class="ring-outer" cx="50" cy="50" r="45" fill="none" stroke="var(--border-glass-hover)" stroke-width="2" stroke-dasharray="4 8" />
-                <circle class="ring-inner" cx="50" cy="50" r="35" fill="none" stroke="var(--color-primary)" stroke-width="1.5" stroke-opacity="0.3" />
-                
-                <!-- Stylized W (Drill Path) -->
-                <path class="w-path" d="M 25,40 L 40,65 L 50,50 L 60,65 L 75,40" fill="none" stroke="url(#neonGlow)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
-                
-                <!-- Glowing Drill Bit/Point -->
-                <circle class="drill-point" cx="75" cy="40" r="4" fill="#fff" />
+                <!-- Solid Green Hexagon -->
+                <polygon points="50,5 88.97,27.5 88.97,72.5 50,95 11.03,72.5 11.03,27.5" fill="var(--color-primary)" />
+                <!-- Cutout W (Dark) -->
+                <path d="M 22,30 L 38,75 L 50,45 L 62,75 L 78,30 L 66,30 L 50,65 L 34,30 Z" fill="var(--bg-primary)" />
             </svg>
             <div class="loader-brand">WORKDRILL</div>
             <div class="loader-bar"><div class="loader-progress"></div></div>
@@ -71,10 +59,8 @@
         <div class="header-container">
             <a href="#home" class="brand-logo">
                 <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="45" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-opacity="0.4" />
-                    <circle cx="50" cy="50" r="35" fill="none" stroke="var(--color-primary)" stroke-width="1" stroke-dasharray="2 4" stroke-opacity="0.6"/>
-                    <path d="M 25,40 L 40,65 L 50,50 L 60,65 L 75,40" fill="none" stroke="var(--color-primary)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
-                    <circle cx="75" cy="40" r="4" fill="#fff" />
+                    <polygon points="50,5 88.97,27.5 88.97,72.5 50,95 11.03,72.5 11.03,27.5" fill="var(--color-primary)" />
+                    <path d="M 22,30 L 38,75 L 50,45 L 62,75 L 78,30 L 66,30 L 50,65 L 34,30 Z" fill="var(--bg-secondary)" />
                 </svg>
                 <span class="brand-text">WORKDRILL</span>
             </a>
