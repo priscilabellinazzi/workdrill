@@ -273,6 +273,8 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
 /* Typographic Preloader */
 .loader-brand-text {
     font-family: var(--font-headers);
