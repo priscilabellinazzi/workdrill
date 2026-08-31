@@ -41,17 +41,21 @@
 
             // SVG do Logotipo convertido em string
             const svgData = `
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 80" width="400" height="400">
                 <defs>
-                    <linearGradient id="neonGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <linearGradient id="wd-green" x1="0%" y1="0%" x2="100%" y2="100%">
                         <stop offset="0%" stop-color="#00e676"/>
                         <stop offset="100%" stop-color="#00f0ff"/>
                     </linearGradient>
+                    <linearGradient id="wd-silver" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="100%" stop-color="#94a3b8"/>
+                    </linearGradient>
                 </defs>
-                <circle cx="50" cy="50" r="45" fill="none" stroke="#00e676" stroke-width="2" stroke-opacity="0.4" stroke-dasharray="4 8"/>
-                <circle cx="50" cy="50" r="35" fill="none" stroke="#00e676" stroke-width="1.5" stroke-opacity="0.3" />
-                <path d="M 25,40 L 40,65 L 50,50 L 60,65 L 75,40" fill="none" stroke="url(#neonGlow)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
-                <circle cx="75" cy="40" r="4" fill="#fff" />
+                <g transform="skewX(-15) translate(30, 0)">
+                    <text x="0" y="65" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="70" fill="url(#wd-silver)">W</text>
+                    <text x="58" y="65" font-family="'Space Grotesk', system-ui, sans-serif" font-weight="800" font-size="70" fill="url(#wd-green)" filter="drop-shadow(-3px 0px 2px rgba(0,0,0,0.5))">D</text>
+                </g>
             </svg>`;
 
             const img = new Image();
