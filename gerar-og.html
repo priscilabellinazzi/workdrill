@@ -35,47 +35,31 @@
             const canvas = document.getElementById('ogCanvas');
             const ctx = canvas.getContext('2d');
 
-            // Fundo escuro (cor principal da Workdrill)
-            ctx.fillStyle = '#121815';
-            ctx.fillRect(0, 0, 1200, 630);
+            // Desenhar o texto "WORK" (Verde) e "DRILL" (Branco)
+            ctx.font = 'bold 110px "Space Grotesk", sans-serif';
+            ctx.textAlign = 'center';
+            
+            // "WORK"
+            ctx.fillStyle = '#00e676';
+            ctx.fillText('WORK', 420, 320);
+            
+            // "DRILL"
+            ctx.fillStyle = '#f8fafc';
+            ctx.fillText('DRILL', 750, 320);
+            
+            // Subtítulo
+            ctx.font = '30px "Space Grotesk", sans-serif';
+            ctx.fillStyle = '#00e676';
+            ctx.letterSpacing = '5px'; // HTML5 Canvas trick
+            ctx.fillText('ENGENHARIA DE REDES SUBTERRÂNEAS', 600, 400);
 
-            // SVG do Logotipo convertido em string
-            const svgData = `
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="400" height="400">
-                <polygon points="50,5 88.97,27.5 88.97,72.5 50,95 11.03,72.5 11.03,27.5" fill="#00e676" />
-                <path d="M 22,30 L 38,75 L 50,45 L 62,75 L 78,30 L 66,30 L 50,65 L 34,30 Z" fill="#121815" />
-            </svg>`;
-
-            const img = new Image();
-            const svg = new Blob([svgData], {type: 'image/svg+xml;charset=utf-8'});
-            const url = URL.createObjectURL(svg);
-
-            img.onload = function() {
-                // Desenhar o logotipo no centro (deslocado um pouco pra cima pra caber o texto)
-                ctx.drawImage(img, 400, 70, 400, 400);
-                URL.revokeObjectURL(url);
-
-                // Desenhar o texto "WORKDRILL"
-                ctx.font = 'bold 80px "Space Grotesk", sans-serif';
-                ctx.fillStyle = '#f8fafc';
-                ctx.textAlign = 'center';
-                ctx.fillText('WORKDRILL', 600, 520);
-                
-                // Subtítulo
-                ctx.font = '30px "Space Grotesk", sans-serif';
-                ctx.fillStyle = '#00e676';
-                ctx.fillText('ENGENHARIA DE REDES SUBTERRÂNEAS', 600, 570);
-
-                // Baixar automaticamente
-                setTimeout(() => {
-                    const link = document.createElement('a');
-                    link.download = 'og-image.jpg';
-                    // Converte pra JPEG de alta qualidade
-                    link.href = canvas.toDataURL('image/jpeg', 0.95);
-                    link.click();
-                }, 1000); // 1 segundo de atraso para carregar a fonte
-            }
-            img.src = url;
+            // Baixar automaticamente
+            setTimeout(() => {
+                const link = document.createElement('a');
+                link.download = 'og-image.jpg';
+                link.href = canvas.toDataURL('image/jpeg', 0.95);
+                link.click();
+            }, 1000);
         };
     </script>
 </body>

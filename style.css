@@ -273,53 +273,69 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
-    text-align: center;
-}
-
-/* Corporate Logo Animation */
-.loader-logo {
-    width: 120px;
-    height: 120px;
-    margin-bottom: 2rem;
-    opacity: 0;
-    transform: scale(0.5);
-    animation: stampIn 1s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-}
-
-@keyframes stampIn {
-    100% { opacity: 1; transform: scale(1); }
-}
-
-.loader-brand {
+/* Typographic Preloader */
+.loader-brand-text {
     font-family: var(--font-headers);
-    font-size: 1.6rem;
-    font-weight: 700;
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideUpFade 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.loader-subtitle {
+    font-family: var(--font-headers);
+    font-size: 0.9rem;
+    font-weight: 500;
     letter-spacing: 0.4em;
-    color: var(--color-text-main);
-    margin-bottom: 1.5rem;
-    text-indent: 0.4em;
-    animation: glowText 3s infinite alternate;
+    color: var(--color-text-muted);
+    margin-bottom: 2.5rem;
+    opacity: 0;
+    animation: fadeInSubtitle 1s ease 0.5s forwards;
 }
 
-@keyframes glowText {
-    0% { text-shadow: 0 0 10px rgba(0, 230, 118, 0); }
-    100% { text-shadow: 0 0 20px rgba(0, 230, 118, 0.3); }
-}
-
-.loader-bar {
-    width: 200px;
-    height: 2px;
+.loader-bar-modern {
+    width: 250px;
+    height: 3px;
     background-color: rgba(255, 255, 255, 0.05);
-    border-radius: 2px;
+    border-radius: 3px;
     overflow: hidden;
     position: relative;
+    opacity: 0;
+    animation: fadeInSubtitle 1s ease 0.8s forwards;
 }
 
-.loader-progress {
+.loader-progress-modern {
     width: 0%;
     height: 100%;
     background-color: var(--color-primary);
-    animation: fillBar 3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    box-shadow: 0 0 10px rgba(0, 230, 118, 0.5);
+    animation: fillBarModern 2.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideUpFade {
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInSubtitle {
+    100% { opacity: 1; }
+}
+
+@keyframes fillBarModern {
+    0% { width: 0%; }
+    50% { width: 60%; }
+    100% { width: 100%; }
+}
+
+/* Header Typographic Logo */
+.typographic-logo {
+    font-family: var(--font-headers);
+    font-size: 1.8rem !important;
+    font-weight: 800;
+    letter-spacing: 1px;
 }
 
 /* ANIMATIONS */
