@@ -279,11 +279,12 @@ a {
     padding: 0 20px;
 }
 
+.loader-logo-w,
 .loader-logo-wd {
     width: 135px;
     height: auto;
     margin-bottom: 22px;
-    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.7));
+    filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 22px rgba(0, 230, 118, 0.3));
 }
 
 .loader-brand {

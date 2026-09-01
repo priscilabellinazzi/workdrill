@@ -3,19 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Workdrill Preloader Test</title>
+    <title>Workdrill - Green W Logo Preview</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            background-color: #0c0d0e;
+            background-color: #0b0c0e;
             color: #fff;
             font-family: 'Montserrat', sans-serif;
             display: flex;
@@ -28,7 +23,7 @@
         .preloader-wrapper {
             position: fixed;
             inset: 0;
-            background: radial-gradient(circle at 50% 45%, #181a1d 0%, #0d0e10 70%, #080809 100%);
+            background: radial-gradient(circle at 50% 45%, #181a1e 0%, #0d0e11 65%, #070809 100%);
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -42,87 +37,76 @@
             align-items: center;
             text-align: center;
             width: 100%;
-            max-width: 420px;
+            max-width: 440px;
             padding: 0 20px;
         }
 
-        /* LOGO MONOGRAM WD */
-        .wd-logo-svg {
-            width: 130px;
+        /* 3D TECH GREEN W LOGO */
+        .loader-logo-w {
+            width: 135px;
             height: auto;
             margin-bottom: 24px;
-            filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.6));
+            filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 20px rgba(0, 230, 118, 0.3));
         }
 
-        /* BRAND TITLE */
         .brand-name {
-            font-family: 'Montserrat', 'Space Grotesk', sans-serif;
+            font-family: 'Space Grotesk', 'Montserrat', sans-serif;
             font-size: 26px;
             font-weight: 700;
             letter-spacing: 0.38em;
-            color: #f3f5f8;
-            margin-bottom: 8px;
+            color: #f1f4f8;
+            margin-bottom: 6px;
             text-indent: 0.38em;
             text-transform: uppercase;
         }
 
-        /* SUBTITLE */
         .brand-subtitle {
             font-family: 'Montserrat', sans-serif;
             font-size: 10.5px;
             font-weight: 600;
             letter-spacing: 0.34em;
-            color: #c99a38;
-            margin-bottom: 42px;
+            color: #00e676;
+            margin-bottom: 38px;
             text-indent: 0.34em;
             text-transform: uppercase;
         }
 
-        /* PROGRESS BAR CONTAINER */
         .progress-track {
             width: 290px;
-            height: 2.5px;
-            background: rgba(220, 225, 230, 0.18);
+            max-width: 85vw;
+            height: 2px;
+            background: rgba(240, 235, 220, 0.22);
             border-radius: 2px;
             position: relative;
-            margin-bottom: 22px;
+            margin-bottom: 20px;
         }
 
-        /* PROGRESS FILL */
         .progress-bar-fill {
             position: absolute;
-            top: 0;
-            left: 0;
+            top: 0; left: 0;
             height: 100%;
-            width: 45%;
-            background: linear-gradient(90deg, #9a7220 0%, #dca331 60%, #ffd772 100%);
+            width: 50%;
+            background: linear-gradient(90deg, #00b359 0%, #00e676 60%, #69f0ae 100%);
             border-radius: 2px;
-            box-shadow: 0 0 12px rgba(220, 163, 49, 0.6), 0 0 4px rgba(255, 215, 114, 0.8);
-            transition: width 0.15s ease-out;
+            box-shadow: 0 0 10px rgba(0, 230, 118, 0.6), 0 0 3px rgba(105, 240, 174, 0.8);
+            transition: width 0.12s ease-out;
         }
 
-        /* GLOWING HEAD / SPARK AT THE TIP */
         .progress-spark {
             position: absolute;
-            right: -2px;
-            top: 50%;
+            right: -2px; top: 50%;
             transform: translateY(-50%);
-            width: 4px;
-            height: 4px;
+            width: 4px; height: 4px;
             background: #ffffff;
             border-radius: 50%;
-            box-shadow: 0 0 8px 3px rgba(255, 255, 255, 0.95), 
-                        0 0 16px 6px rgba(246, 196, 75, 0.85),
-                        0 0 28px 10px rgba(220, 163, 49, 0.4);
+            box-shadow: 0 0 6px 2px #ffffff, 0 0 14px 4px rgba(0, 230, 118, 0.9), 0 0 24px 8px rgba(0, 230, 118, 0.4);
         }
 
-        /* LOADING TEXT */
         .loading-text {
-            font-family: 'Montserrat', sans-serif;
             font-size: 9.5px;
             font-weight: 500;
             letter-spacing: 0.42em;
-            color: #6c727e;
+            color: #717885;
             text-indent: 0.42em;
             text-transform: uppercase;
         }
@@ -132,74 +116,75 @@
     <div class="preloader-wrapper">
         <div class="preloader-inner">
             
-            <!-- WD METALLIC VECTOR LOGO -->
-            <svg class="wd-logo-svg" viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- HIGH-TECH 3D EMERALD GREEN W LOGO -->
+            <svg class="loader-logo-w" viewBox="0 0 180 110" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <defs>
-                    <!-- Gold Gradient -->
-                    <linearGradient id="goldGrad" x1="20%" y1="0%" x2="80%" y2="100%">
-                        <stop offset="0%" stop-color="#fae392" />
-                        <stop offset="35%" stop-color="#dfa837" />
-                        <stop offset="70%" stop-color="#ab7a1d" />
-                        <stop offset="100%" stop-color="#f5d475" />
+                    <!-- Bright Emerald / Neon Gradient (Highlights) -->
+                    <linearGradient id="neonGreen1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#80ffd4"/>
+                        <stop offset="35%" stop-color="#00e676"/>
+                        <stop offset="85%" stop-color="#00a84f"/>
+                        <stop offset="100%" stop-color="#00e676"/>
                     </linearGradient>
 
-                    <!-- Silver Platinum Metallic Gradient (Left stroke) -->
-                    <linearGradient id="silverLeft" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stop-color="#ffffff" />
-                        <stop offset="40%" stop-color="#d4d8df" />
-                        <stop offset="75%" stop-color="#8c93a0" />
-                        <stop offset="100%" stop-color="#b5bcc7" />
+                    <!-- Deep Emerald Shade Gradient (3D Depth) -->
+                    <linearGradient id="deepGreen1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#00b050"/>
+                        <stop offset="50%" stop-color="#006830"/>
+                        <stop offset="100%" stop-color="#00401d"/>
                     </linearGradient>
 
-                    <!-- Silver Middle & Right (with metallic reflection) -->
-                    <linearGradient id="silverBody" x1="10%" y1="10%" x2="90%" y2="90%">
-                        <stop offset="0%" stop-color="#ffffff" />
-                        <stop offset="30%" stop-color="#d8dce2" />
-                        <stop offset="60%" stop-color="#9aa2af" />
-                        <stop offset="85%" stop-color="#e9edf2" />
-                        <stop offset="100%" stop-color="#b1b8c4" />
+                    <!-- Pure Emerald Gradient for Right Wing -->
+                    <linearGradient id="neonGreen2" x1="20%" y1="0%" x2="80%" y2="100%">
+                        <stop offset="0%" stop-color="#69f0ae"/>
+                        <stop offset="50%" stop-color="#00e676"/>
+                        <stop offset="100%" stop-color="#008f43"/>
                     </linearGradient>
 
-                    <!-- D-Arch Gradient -->
-                    <linearGradient id="silverArch" x1="0%" y1="0%" x2="100%" y2="50%">
-                        <stop offset="0%" stop-color="#ffffff" />
-                        <stop offset="25%" stop-color="#e2e6eb" />
-                        <stop offset="60%" stop-color="#8c93a0" />
-                        <stop offset="85%" stop-color="#cad0d8" />
-                        <stop offset="100%" stop-color="#ffffff" />
+                    <!-- Platinum/White Bevel Edge -->
+                    <linearGradient id="bevelLight" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+                        <stop offset="100%" stop-color="#00e676" stop-opacity="0.2"/>
                     </linearGradient>
-                    
-                    <!-- Drop Shadow -->
-                    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-                        <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+
+                    <filter id="logoShadow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.7"/>
                     </filter>
                 </defs>
 
-                <!-- 1. Gold Accent Segment (Upper left slanted block) -->
-                <path d="M42 12 L62 12 L77 45 L57 45 Z" fill="url(#goldGrad)" filter="url(#softShadow)" />
+                <!-- STROKE 1: Left Wing Outer Facet -->
+                <path d="M22 18 L48 18 L76 86 L50 86 Z" fill="url(#neonGreen1)" filter="url(#logoShadow)" />
+                <!-- STROKE 1: Bevel Top/Inner Shadow -->
+                <path d="M44 18 L48 18 L76 86 L72 86 Z" fill="url(#deepGreen1)" opacity="0.7" />
 
-                <!-- 2. Silver Left Lower Stem (Completing the first W slant) -->
-                <path d="M57 45 L77 45 L94 82 L74 82 Z" fill="url(#silverLeft)" />
+                <!-- STROKE 2: Center-Left V (Going up from bottom left to center peak) -->
+                <path d="M50 86 L76 86 L94 42 L68 42 Z" fill="url(#deepGreen1)" filter="url(#logoShadow)" />
+                <!-- STROKE 2: Top Highlight -->
+                <path d="M68 42 L94 42 L90 46 L72 46 Z" fill="url(#bevelLight)" />
 
-                <!-- 3. Silver Central Apex & Right W Stem -->
-                <path d="M74 82 L94 82 L112 45 L129 82 L149 82 L124 28 L104 28 L93 52 L83 28 L74 28 Z" fill="url(#silverBody)" filter="url(#softShadow)" />
+                <!-- STROKE 3: Center-Right V (Going down from center peak to bottom right) -->
+                <path d="M94 42 L120 42 L104 86 L78 86 Z" fill="url(#neonGreen1)" filter="url(#logoShadow)" />
 
-                <!-- 4. Silver D Curve (Harmoniously looping from the right W stem) -->
-                <path d="M124 12 L150 12 C168 12 178 26 178 47 C178 68 168 82 150 82 L132 82 L144 66 L150 66 C159 66 163 58 163 47 C163 36 159 28 150 28 L133 28 Z" fill="url(#silverArch)" />
+                <!-- STROKE 4: Right Wing Outer Facet (Rising up to complete the iconic W) -->
+                <path d="M104 86 L130 86 L158 18 L132 18 Z" fill="url(#neonGreen2)" filter="url(#logoShadow)" />
+                <!-- STROKE 4: Left Inner Shadow for 3D Overlap effect -->
+                <path d="M104 86 L108 86 L136 18 L132 18 Z" fill="url(#deepGreen1)" opacity="0.6" />
+                <!-- STROKE 4: Bevel Highlight Edge -->
+                <path d="M132 18 L158 18 L154 22 L136 22 Z" fill="url(#bevelLight)" />
             </svg>
 
-            <!-- BRAND TYPOGRAPHY -->
-            <h1 class="brand-name">WORKDRILL</h1>
-            <p class="brand-subtitle">SOLUÇÕES EM PERFURAÇÃO</p>
+            <!-- Brand Typography -->
+            <div class="brand-name">WORKDRILL</div>
+            <div class="brand-subtitle">SOLUÇÕES EM PERFURAÇÃO</div>
 
-            <!-- MINIMALIST PROGRESS BAR WITH LEADING SPARK -->
+            <!-- Progress Bar -->
             <div class="progress-track">
                 <div class="progress-bar-fill" id="pBar">
                     <div class="progress-spark"></div>
                 </div>
             </div>
 
-            <!-- STATUS TEXT -->
+            <!-- Status Text -->
             <div class="loading-text">CARREGANDO...</div>
 
         </div>
