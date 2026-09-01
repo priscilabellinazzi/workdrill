@@ -279,6 +279,16 @@ a {
     padding: 0 20px;
 }
 
+.loader-logo-img {
+    width: 140px;
+    height: auto;
+    margin-bottom: 22px;
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.8));
+    display: block;
+    object-fit: contain;
+    mix-blend-mode: screen;
+}
+
 .loader-logo-w,
 .loader-logo-wd {
     width: 135px;
@@ -422,6 +432,14 @@ a {
 .logo-icon {
     width: 44px;
     height: auto;
+}
+
+.logo-icon-img {
+    height: 32px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    mix-blend-mode: screen;
 }
 
 .nav-menu {
