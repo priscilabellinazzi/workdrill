@@ -9,21 +9,22 @@ document.addEventListener('DOMContentLoaded', () => {
     const preloader = document.getElementById('preloader');
     const progressBar = document.querySelector('.loader-progress');
     
-    // Simulate loading progress
-    let width = 0;
-    const interval = setInterval(() => {
-        if (width >= 100) {
-            clearInterval(interval);
-            setTimeout(() => {
-                preloader.classList.add('fade-out');
-                document.body.style.overflowY = 'auto';
-            }, 500);
-        } else {
-            width += Math.random() * 15;
-            if (width > 100) width = 100;
-            progressBar.style.width = width + '%';
-        }
-    }, 100);
+    if (preloader && progressBar) {
+        let width = 0;
+        const interval = setInterval(() => {
+            if (width >= 100) {
+                clearInterval(interval);
+                setTimeout(() => {
+                    preloader.classList.add('fade-out');
+                    document.body.style.overflowY = 'auto';
+                }, 400);
+            } else {
+                const increment = width < 70 ? Math.random() * 12 + 6 : Math.random() * 8 + 3;
+                width = Math.min(100, width + increment);
+                progressBar.style.width = width + '%';
+            }
+        }, 70);
+    }
 
     /* ==========================================
        2. HEADER SCROLL EFFECT

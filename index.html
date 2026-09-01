@@ -42,61 +42,60 @@
     <!-- PRELOADER -->
     <div id="preloader">
         <div class="preloader-content">
-            <!-- WD Monogram – Design Aprovado -->
-            <svg class="loader-logo" viewBox="0 0 85 62" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <linearGradient id="lg-s" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
-                        <stop offset="0%"   stop-color="#f2f2f2"/>
-                        <stop offset="35%"  stop-color="#ffffff"/>
-                        <stop offset="100%" stop-color="#7a8a9a"/>
-                    </linearGradient>
-                    <linearGradient id="lg-a" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
-                        <stop offset="0%"   stop-color="#d6b97a"/>
-                        <stop offset="100%" stop-color="#9a7230"/>
-                    </linearGradient>
-                </defs>
+            <!-- Modern Metallic 3D-effect WD Monogram Logo -->
+            <div class="loader-logo-wrap">
+                <svg class="loader-logo" viewBox="0 0 160 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <!-- Chrome / Silver Metallic Satin Gradient -->
+                        <linearGradient id="wdSilver" x1="20" y1="15" x2="140" y2="95" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFFFFF"/>
+                            <stop offset="25%" stop-color="#E8EBEF"/>
+                            <stop offset="55%" stop-color="#9BA3A9"/>
+                            <stop offset="80%" stop-color="#D5D9DC"/>
+                            <stop offset="100%" stop-color="#7C848C"/>
+                        </linearGradient>
 
-                <!--
-                  W = dois traços diagonais que CONVERGEM na base (forma V).
-                  Listra esquerda: inclina levemente p/ direita ao descer (\)
-                  Listra direita:  inclina levemente p/ esquerda ao descer (/)
-                  Acento dourado: tira fina entre elas, visível no topo
-                -->
+                        <!-- Warm Gold Metallic Gradient -->
+                        <linearGradient id="wdGold" x1="35" y1="18" x2="66" y2="46" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFE89E"/>
+                            <stop offset="40%" stop-color="#D4AF37"/>
+                            <stop offset="80%" stop-color="#9E7A1C"/>
+                            <stop offset="100%" stop-color="#C59B27"/>
+                        </linearGradient>
 
-                <!-- Listra esquerda do W  (\ direção) -->
-                <polygon points="4,0  17,0  26,62  13,62"  fill="url(#lg-s)"/>
+                        <!-- Soft Bevel Depth Shadow -->
+                        <filter id="wdShadow" x="-20%" y="-20%" width="140%" height="140%" filterUnits="userSpaceOnUse">
+                            <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.7"/>
+                        </filter>
+                    </defs>
 
-                <!-- Acento dourado (fina, visível no topo entre as listras) -->
-                <polygon points="17,0  21,0  30,62  26,62" fill="url(#lg-a)"/>
+                    <g filter="url(#wdShadow)">
+                        <!-- Gold Accent Top Bar of W -->
+                        <path d="M 48,18 L 66,18 L 53,46 L 35,46 Z" fill="url(#wdGold)" />
 
-                <!-- Listra direita do W  (/ direção, espelha a esquerda) -->
-                <polygon points="21,0  34,0  25,62  12,62" fill="url(#lg-s)"/>
+                        <!-- W Left Leg -->
+                        <path d="M 22,18 L 40,18 L 24,52 L 42,90 L 24,90 L 6,52 Z" fill="url(#wdSilver)" />
+                        
+                        <!-- W Center Peak & Right Leg -->
+                        <path d="M 35,48 L 53,48 L 68,80 L 58,90 L 42,90 Z" fill="url(#wdSilver)" />
+                        <path d="M 53,48 L 71,48 L 86,80 L 76,90 L 58,90 Z" fill="url(#wdSilver)" />
 
-                <!--
-                  D = letra D arredondada com traço uniforme (fill-rule evenodd)
-                  Barra esquerda + arco exterior menos arco interior = espessura uniforme
-                -->
-                <path fill="url(#lg-s)" fill-rule="evenodd"
-                    d="
-                        M 40,0
-                        L 57,0
-                        Q 83,0  83,31
-                        Q 83,62 57,62
-                        L 40,62
-                        Z
-
-                        M 49,9
-                        L 56,9
-                        Q 73,9  73,31
-                        Q 73,53 56,53
-                        L 49,53
-                        Z
-                    "/>
-            </svg>
+                        <!-- D Monogram Curved Loop -->
+                        <path d="M 74,18 L 112,18 C 138,18 152,36 146,58 C 141,78 123,90 98,90 L 76,90 L 86,68 L 98,68 C 114,68 122,60 125,48 C 127,38 121,32 108,32 L 88,32 Z" fill="url(#wdSilver)" />
+                    </g>
+                </svg>
+            </div>
+            
             <div class="loader-brand">WORKDRILL</div>
             <div class="loader-subtitle">SOLUÇÕES EM PERFURAÇÃO</div>
-            <div class="loader-bar"><div class="loader-progress"></div></div>
-            <div class="loader-text">CARREGANDO...</div>
+            
+            <div class="loader-bar">
+                <div class="loader-progress">
+                    <span class="loader-glow-tip"></span>
+                </div>
+            </div>
+            
+            <div class="loader-status">CARREGANDO...</div>
         </div>
     </div>
 
@@ -104,24 +103,24 @@
     <header class="main-header">
         <div class="header-container">
             <a href="#home" class="brand-logo">
-                <svg class="logo-icon" viewBox="0 0 85 62" xmlns="http://www.w3.org/2000/svg">
+                <svg class="logo-icon" viewBox="0 0 160 110" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <defs>
-                        <linearGradient id="lg-s-nav" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
-                            <stop offset="0%"   stop-color="#f2f2f2"/>
-                            <stop offset="35%"  stop-color="#ffffff"/>
-                            <stop offset="100%" stop-color="#7a8a9a"/>
+                        <linearGradient id="wdSilverHeader" x1="20" y1="15" x2="140" y2="95" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFFFFF"/>
+                            <stop offset="50%" stop-color="#D5D9DC"/>
+                            <stop offset="100%" stop-color="#8D959C"/>
+                        </linearGradient>
+                        <linearGradient id="wdGoldHeader" x1="35" y1="18" x2="66" y2="46" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FFE89E"/>
+                            <stop offset="50%" stop-color="#D4AF37"/>
+                            <stop offset="100%" stop-color="#A17B1B"/>
                         </linearGradient>
                     </defs>
-                    <!-- W: listra esquerda -->
-                    <polygon points="4,0  17,0  26,62  13,62" fill="url(#lg-s-nav)"/>
-                    <!-- W: acento verde (usa cor da marca em vez de dourado no menu) -->
-                    <polygon points="17,0  21,0  30,62  26,62" fill="var(--color-primary)"/>
-                    <!-- W: listra direita -->
-                    <polygon points="21,0  34,0  25,62  12,62" fill="url(#lg-s-nav)"/>
-                    <!-- D arredondado -->
-                    <path fill="url(#lg-s-nav)" fill-rule="evenodd"
-                        d="M 40,0 L 57,0 Q 83,0 83,31 Q 83,62 57,62 L 40,62 Z
-                           M 49,9 L 56,9 Q 73,9 73,31 Q 73,53 56,53 L 49,53 Z"/>
+                    <path d="M 48,18 L 66,18 L 53,46 L 35,46 Z" fill="url(#wdGoldHeader)" />
+                    <path d="M 22,18 L 40,18 L 24,52 L 42,90 L 24,90 L 6,52 Z" fill="url(#wdSilverHeader)" />
+                    <path d="M 35,48 L 53,48 L 68,80 L 58,90 L 42,90 Z" fill="url(#wdSilverHeader)" />
+                    <path d="M 53,48 L 71,48 L 86,80 L 76,90 L 58,90 Z" fill="url(#wdSilverHeader)" />
+                    <path d="M 74,18 L 112,18 C 138,18 152,36 146,58 C 141,78 123,90 98,90 L 76,90 L 86,68 L 98,68 C 114,68 122,60 125,48 C 127,38 121,32 108,32 L 88,32 Z" fill="url(#wdSilverHeader)" />
                 </svg>
                 <span class="brand-text">WORKDRILL</span>
             </a>

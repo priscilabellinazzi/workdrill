@@ -256,8 +256,9 @@ a {
     left: 0;
     width: 100%;
     height: 100%;
-    background: radial-gradient(circle at center, var(--bg-secondary) 0%, var(--bg-primary) 100%);
-    z-index: 9999;
+    background-color: #0c0e0d;
+    background: radial-gradient(circle at center, #151817 0%, #080908 100%);
+    z-index: 99999;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -273,81 +274,98 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     text-align: center;
+    width: 100%;
+    max-width: 480px;
+    padding: 20px;
+}
+
+.loader-logo-wrap {
+    width: 140px;
+    height: 96px;
+    margin-bottom: 2.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .loader-logo {
-    width: 180px;
-    height: auto;
-    margin-bottom: 2.5rem;
-    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.7));
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.8));
+    animation: logoFloat 4s ease-in-out infinite alternate;
+}
+
+@keyframes logoFloat {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-4px); }
 }
 
 .loader-brand {
     font-family: var(--font-headers);
-    font-size: 1.9rem;
-    font-weight: 600;
-    letter-spacing: 0.45em;
-    color: var(--color-text-main);
-    margin-bottom: 0.35rem;
-    text-indent: 0.45em;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: 0.38em;
+    color: #f3f5f4;
+    margin-bottom: 0.45rem;
+    text-indent: 0.38em;
 }
 
 .loader-subtitle {
-    font-family: var(--font-body);
-    font-size: 0.65rem;
-    font-weight: 400;
-    letter-spacing: 0.35em;
-    color: #9fb0aa;
-    margin-bottom: 3rem;
-    text-indent: 0.35em;
-    text-transform: uppercase;
+    font-family: var(--font-headers);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    color: #d4af37;
+    margin-bottom: 2.8rem;
+    text-indent: 0.28em;
+    opacity: 0.95;
 }
 
 .loader-bar {
-    width: 300px;
-    height: 1.5px;
-    background-color: rgba(255, 255, 255, 0.08);
-    border-radius: 2px;
-    overflow: visible;
+    width: 320px;
+    max-width: 82vw;
+    height: 2.5px;
+    background-color: rgba(225, 220, 205, 0.22);
+    border-radius: 3px;
     position: relative;
-    margin-bottom: 1.5rem;
-}
-
-.loader-text {
-    font-family: var(--font-body);
-    font-size: 0.75rem;
-    font-weight: 500;
-    letter-spacing: 0.2em;
-    color: var(--color-text-muted);
-    text-transform: uppercase;
-    animation: pulseText 2s infinite alternate;
-}
-
-@keyframes pulseText {
-    0% { opacity: 0.5; }
-    100% { opacity: 1; }
+    overflow: visible;
+    margin-bottom: 1.4rem;
 }
 
 .loader-progress {
     width: 0%;
     height: 100%;
-    background: linear-gradient(90deg, rgba(0,230,118,0) 0%, rgba(0,230,118,0.8) 70%, #ffffff 100%);
-    box-shadow: 0 0 15px var(--color-primary);
+    background: linear-gradient(90deg, #00c853 0%, #00e676 60%, #69f0ae 100%);
+    border-radius: 3px;
     position: relative;
-    animation: fillBar 3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    box-shadow: 0 0 10px rgba(0, 230, 118, 0.6);
 }
 
-.loader-progress::after {
-    content: '';
+.loader-glow-tip {
     position: absolute;
-    right: 0;
-    top: -2px;
-    width: 15px;
-    height: 6px;
-    background-color: #ffffff;
+    right: -4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
     border-radius: 50%;
-    box-shadow: 0 0 10px 4px #ffffff, 0 0 20px 8px var(--color-accent);
+    background-color: #ffffff;
+    box-shadow: 0 0 10px 3px #ffffff,
+                0 0 20px 6px rgba(0, 230, 118, 0.9),
+                0 0 35px 12px rgba(255, 255, 255, 0.75);
+    pointer-events: none;
+}
+
+.loader-status {
+    font-family: var(--font-body);
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.3em;
+    text-indent: 0.3em;
+    color: #7b857f;
+    text-transform: uppercase;
 }
 
 /* ANIMATIONS */
@@ -418,9 +436,10 @@ a {
 }
 
 .logo-icon {
-    width: 32px;
-    height: 32px;
-    color: var(--color-primary);
+    width: 38px;
+    height: 26px;
+    display: inline-block;
+    vertical-align: middle;
 }
 
 .nav-menu {
