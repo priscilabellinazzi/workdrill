@@ -283,7 +283,7 @@ a {
 .loader-logo-exact {
     width: 145px;
     height: auto;
-    margin-bottom: 24px;
+    margin-bottom: 12px;
     display: block;
     object-fit: contain;
 }
