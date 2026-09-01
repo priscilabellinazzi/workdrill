@@ -41,32 +41,33 @@
 
             // SVG do Logotipo convertido em string
             const svgData = `
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" width="480" height="330">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 110" width="500" height="275">
                 <defs>
-                    <linearGradient id="wdSilverOG" x1="20" y1="15" x2="140" y2="95" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#FFFFFF"/>
-                        <stop offset="25%" stop-color="#E8EBEF"/>
-                        <stop offset="55%" stop-color="#9BA3A9"/>
-                        <stop offset="80%" stop-color="#D5D9DC"/>
-                        <stop offset="100%" stop-color="#7C848C"/>
+                    <linearGradient id="gGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fae392"/>
+                        <stop offset="35%" stop-color="#dfa837"/>
+                        <stop offset="70%" stop-color="#ab7a1d"/>
+                        <stop offset="100%" stop-color="#f5d475"/>
                     </linearGradient>
-                    <linearGradient id="wdGoldOG" x1="35" y1="18" x2="66" y2="46" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stop-color="#FFE89E"/>
-                        <stop offset="40%" stop-color="#D4AF37"/>
-                        <stop offset="80%" stop-color="#9E7A1C"/>
-                        <stop offset="100%" stop-color="#C59B27"/>
+                    <linearGradient id="gSilv" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="30%" stop-color="#d8dce2"/>
+                        <stop offset="65%" stop-color="#9aa2af"/>
+                        <stop offset="85%" stop-color="#e9edf2"/>
+                        <stop offset="100%" stop-color="#b1b8c4"/>
                     </linearGradient>
-                    <filter id="wdShadowOG" x="-20%" y="-20%" width="140%" height="140%" filterUnits="userSpaceOnUse">
-                        <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.7"/>
-                    </filter>
+                    <linearGradient id="gArch" x1="0%" y1="0%" x2="100%" y2="50%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="25%" stop-color="#e2e6eb"/>
+                        <stop offset="60%" stop-color="#8c93a0"/>
+                        <stop offset="85%" stop-color="#cad0d8"/>
+                        <stop offset="100%" stop-color="#ffffff"/>
+                    </linearGradient>
                 </defs>
-                <g filter="url(#wdShadowOG)">
-                    <path d="M 48,18 L 66,18 L 53,46 L 35,46 Z" fill="url(#wdGoldOG)" />
-                    <path d="M 22,18 L 40,18 L 24,52 L 42,90 L 24,90 L 6,52 Z" fill="url(#wdSilverOG)" />
-                    <path d="M 35,48 L 53,48 L 68,80 L 58,90 L 42,90 Z" fill="url(#wdSilverOG)" />
-                    <path d="M 53,48 L 71,48 L 86,80 L 76,90 L 58,90 Z" fill="url(#wdSilverOG)" />
-                    <path d="M 74,18 L 112,18 C 138,18 152,36 146,58 C 141,78 123,90 98,90 L 76,90 L 86,68 L 98,68 C 114,68 122,60 125,48 C 127,38 121,32 108,32 L 88,32 Z" fill="url(#wdSilverOG)" />
-                </g>
+                <path d="M42 14 L62 14 L77 46 L57 46 Z" fill="url(#gGold)" />
+                <path d="M57 46 L77 46 L94 82 L74 82 Z" fill="url(#gSilv)" />
+                <path d="M74 82 L94 82 L112 46 L128 82 L148 82 L124 30 L105 30 L94 52 L84 30 L74 30 Z" fill="url(#gSilv)" />
+                <path d="M124 14 L150 14 C168 14 178 28 178 48 C178 68 168 82 150 82 L132 82 L144 66 L150 66 C159 66 163 58 163 48 C163 38 159 30 150 30 L133 30 Z" fill="url(#gArch)" />
             </svg>`;
 
             const img = new Image();
@@ -75,19 +76,21 @@
 
             img.onload = function() {
                 // Desenhar o logotipo no centro
-                ctx.drawImage(img, 360, 90, 480, 330);
+                ctx.drawImage(img, 350, 90, 500, 275);
                 URL.revokeObjectURL(url);
 
                 // Desenhar o texto "WORKDRILL"
-                ctx.font = 'bold 64px "Space Grotesk", sans-serif';
-                ctx.fillStyle = '#f3f5f4';
+                ctx.font = 'bold 72px "Space Grotesk", sans-serif';
+                ctx.fillStyle = '#f8fafc';
                 ctx.textAlign = 'center';
-                ctx.fillText('WORKDRILL', 600, 470);
+                ctx.letterSpacing = '18px';
+                ctx.fillText('WORKDRILL', 600, 440);
                 
                 // Subtítulo
                 ctx.font = '600 24px "Space Grotesk", sans-serif';
-                ctx.fillStyle = '#d4af37';
-                ctx.fillText('SOLUÇÕES EM PERFURAÇÃO', 600, 525);
+                ctx.fillStyle = '#c99a38';
+                ctx.letterSpacing = '8px';
+                ctx.fillText('SOLUÇÕES EM PERFURAÇÃO', 600, 495);
 
                 // Baixar automaticamente
                 setTimeout(() => {
@@ -96,7 +99,7 @@
                     // Converte pra JPEG de alta qualidade
                     link.href = canvas.toDataURL('image/jpeg', 0.95);
                     link.click();
-                }, 1000); // 1 segundo de atraso para carregar a fonte
+                }, 1000);
             }
             img.src = url;
         };

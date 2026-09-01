@@ -256,8 +256,8 @@ a {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: #121614;
-    z-index: 99999;
+    background: radial-gradient(circle at 50% 45%, #181a1e 0%, #0d0e11 65%, #070809 100%);
+    z-index: 9999;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -273,103 +273,94 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     text-align: center;
     width: 100%;
-    max-width: 520px;
-    padding: 20px;
+    max-width: 440px;
+    padding: 0 20px;
 }
 
-.loader-logo-wrap {
-    width: 155px;
-    height: 92px;
-    margin-bottom: 2.4rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.loader-logo {
-    width: 100%;
-    height: 100%;
-    filter: drop-shadow(0 6px 16px rgba(0, 0, 0, 0.6));
+.loader-logo-wd {
+    width: 135px;
+    height: auto;
+    margin-bottom: 22px;
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.7));
 }
 
 .loader-brand {
-    font-family: var(--font-headers);
-    font-size: 2.1rem;
-    font-weight: 500;
-    letter-spacing: 0.46em;
-    color: #F5EFEB;
-    margin-bottom: 0.55rem;
-    text-indent: 0.46em;
+    font-family: var(--font-headers), 'Montserrat', sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.38em;
+    color: #f1f4f8;
+    margin-bottom: 6px;
+    text-indent: 0.38em;
+    text-transform: uppercase;
 }
 
 .loader-subtitle {
-    font-family: var(--font-headers);
-    font-size: 0.82rem;
-    font-weight: 400;
-    letter-spacing: 0.38em;
-    color: #6C8270;
-    margin-bottom: 3.2rem;
-    text-indent: 0.38em;
+    font-family: 'Montserrat', var(--font-body), sans-serif;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.34em;
+    color: #c99a38;
+    margin-bottom: 38px;
+    text-indent: 0.34em;
+    text-transform: uppercase;
 }
 
-.loader-bar {
-    width: 380px;
-    max-width: 86vw;
-    height: 2.5px;
-    background-color: #D3C7B5;
+.loader-bar-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.loader-progress-track {
+    width: 290px;
+    max-width: 85vw;
+    height: 2px;
+    background-color: rgba(240, 235, 220, 0.22); /* Bege claro representando a parte não carregada */
     border-radius: 2px;
     position: relative;
-    overflow: visible;
-    margin-bottom: 1.8rem;
 }
 
 .loader-progress {
-    width: 0%;
+    position: absolute;
+    top: 0;
+    left: 0;
     height: 100%;
-    background: #00E676;
+    width: 0%;
+    background: linear-gradient(90deg, #00b359 0%, #00e676 60%, #69f0ae 100%); /* Verde preenchendo da esquerda pra direita */
     border-radius: 2px;
-    position: relative;
-    box-shadow: 0 0 10px rgba(0, 230, 118, 0.7);
+    box-shadow: 0 0 10px rgba(0, 230, 118, 0.6), 0 0 3px rgba(105, 240, 174, 0.8);
+    transition: width 0.12s ease-out;
 }
 
-.loader-glow-tip {
+.loader-spark {
     position: absolute;
-    right: -4px;
+    right: -2px;
     top: 50%;
     transform: translateY(-50%);
-    width: 8px;
-    height: 8px;
+    width: 4px;
+    height: 4px;
+    background: #ffffff;
     border-radius: 50%;
-    background-color: #ffffff;
-    box-shadow: 0 0 8px 3px #ffffff,
-                0 0 16px 6px rgba(0, 230, 118, 0.95),
-                0 0 28px 10px rgba(255, 255, 255, 0.8);
-    pointer-events: none;
+    box-shadow: 0 0 6px 2px #ffffff,
+                0 0 14px 4px rgba(0, 230, 118, 0.9),
+                0 0 24px 8px rgba(0, 230, 118, 0.4);
 }
 
 .loader-status {
-    font-family: var(--font-body);
-    font-size: 0.68rem;
-    font-weight: 400;
+    font-family: 'Montserrat', var(--font-body), sans-serif;
+    font-size: 9.5px;
+    font-weight: 500;
     letter-spacing: 0.42em;
+    color: #717885;
     text-indent: 0.42em;
-    color: #58675C;
     text-transform: uppercase;
 }
 
 /* ANIMATIONS */
-@keyframes spin {
-    to { transform: rotate(360deg); }
-}
-@keyframes drawPath {
-    to { stroke-dashoffset: 0; }
-}
-@keyframes fillBar {
-    to { width: 100%; }
-}
 @keyframes pulseGlow {
     0%, 100% { box-shadow: 0 0 15px rgba(0, 230, 118, 0.2); }
     50% { box-shadow: 0 0 30px rgba(0, 230, 118, 0.5); }
@@ -428,10 +419,8 @@ a {
 }
 
 .logo-icon {
-    width: 38px;
-    height: 26px;
-    display: inline-block;
-    vertical-align: middle;
+    width: 44px;
+    height: auto;
 }
 
 .nav-menu {
