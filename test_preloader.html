@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Workdrill - Green W Logo Preview</title>
+    <title>Workdrill - Exact Vector WD Logo & Pure Black Preloader</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            background-color: #0b0c0e;
+            background-color: #000000;
             color: #fff;
             font-family: 'Montserrat', sans-serif;
             display: flex;
@@ -23,7 +23,7 @@
         .preloader-wrapper {
             position: fixed;
             inset: 0;
-            background: radial-gradient(circle at 50% 45%, #181a1e 0%, #0d0e11 65%, #070809 100%);
+            background-color: #000000; /* Pure Black Background */
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -41,12 +41,12 @@
             padding: 0 20px;
         }
 
-        /* 3D TECH GREEN W LOGO */
-        .loader-logo-w {
-            width: 135px;
+        /* EXACT VECTOR WD LOGO */
+        .wd-exact-svg {
+            width: 145px;
             height: auto;
             margin-bottom: 24px;
-            filter: drop-shadow(0 14px 28px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 20px rgba(0, 230, 118, 0.3));
+            display: block;
         }
 
         .brand-name {
@@ -54,7 +54,7 @@
             font-size: 26px;
             font-weight: 700;
             letter-spacing: 0.38em;
-            color: #f1f4f8;
+            color: #ffffff;
             margin-bottom: 6px;
             text-indent: 0.38em;
             text-transform: uppercase;
@@ -65,7 +65,7 @@
             font-size: 10.5px;
             font-weight: 600;
             letter-spacing: 0.34em;
-            color: #00e676;
+            color: #d4a34b; /* Gold/Beige matching the accent */
             margin-bottom: 38px;
             text-indent: 0.34em;
             text-transform: uppercase;
@@ -75,7 +75,7 @@
             width: 290px;
             max-width: 85vw;
             height: 2px;
-            background: rgba(240, 235, 220, 0.22);
+            background: rgba(255, 255, 255, 0.15);
             border-radius: 2px;
             position: relative;
             margin-bottom: 20px;
@@ -85,10 +85,10 @@
             position: absolute;
             top: 0; left: 0;
             height: 100%;
-            width: 50%;
+            width: 55%;
             background: linear-gradient(90deg, #00b359 0%, #00e676 60%, #69f0ae 100%);
             border-radius: 2px;
-            box-shadow: 0 0 10px rgba(0, 230, 118, 0.6), 0 0 3px rgba(105, 240, 174, 0.8);
+            box-shadow: 0 0 12px rgba(0, 230, 118, 0.7), 0 0 4px rgba(105, 240, 174, 0.9);
             transition: width 0.12s ease-out;
         }
 
@@ -116,8 +116,21 @@
     <div class="preloader-wrapper">
         <div class="preloader-inner">
             
-            <!-- EXACT WD LOGO IMAGE -->
-            <img src="logo-wd.png" alt="Workdrill Logo" style="width: 140px; height: auto; margin-bottom: 22px; filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.8)); mix-blend-mode: screen; display: block;">
+            <!-- 100% Vectorized Crisp WD Logo (Zero box, 100% transparent background) -->
+            <svg class="wd-exact-svg" viewBox="0 0 240 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Beige Accent Slanted Block -->
+                <path d="M88 24 L108 24 L126 56 L106 56 Z" fill="#e5d7c3" />
+
+                <!-- White Left Diagonal of W -->
+                <path d="M48 24 L69 24 L106 96 L85 96 Z" fill="#ffffff" />
+
+                <!-- White Center V of W -->
+                <path d="M85 96 L106 96 L124 64 L106 56 L88 56 Z" fill="#ffffff" />
+                <path d="M124 64 L142 96 L163 96 L137 50 L124 50 Z" fill="#ffffff" />
+
+                <!-- White D Loop -->
+                <path d="M139 24 L180 24 C203 24 218 39 218 60 C218 81 203 96 180 96 L142 96 L152 76 L180 76 C191 76 197 69 197 60 C197 51 191 44 180 44 L150 44 Z" fill="#ffffff" />
+            </svg>
 
             <!-- Brand Typography -->
             <div class="brand-name">WORKDRILL</div>
