@@ -147,13 +147,13 @@ document.addEventListener('DOMContentLoaded', () => {
         mnd: {
             title: "Perfuração Horizontal Dirigida (MND)",
             tag: "Método Não Destrutivo",
-            img: "13.jpeg",
+            img: "",
             desc: "A Workdrill executa a Perfuração Horizontal Dirigida (MND), permitindo a instalação de tubulações subterrâneas sem a necessidade de aberturas de valas na superfície.<br><br>Ideal para travessias sob rodovias, ferrovias, rios e grandes avenidas metropolitanas. Evita impactos socioambientais no tráfego urbano, preserva pavimentos e calçadas, além de garantir máxima agilidade e economia na recomposição."
         },
         dutos: {
             title: "Instalação de Dutos",
             tag: "Infraestrutura Subterrânea",
-            img: "2.jpeg",
+            img: "",
             desc: "Instalação de dutos plásticos e metálicos utilizando métodos destrutivos (MD) e não destrutivos (MND).<br><br>Atendemos integralmente concessionárias dos setores de telecomunicações, saneamento básico, gás canalizado e distribuição elétrica. Nossos serviços englobam a preparação da vala, o assentamento seguro e a execução de soldagem PEAD (Polietileno de Alta Densidade) por termofusão e eletrofusão por profissionais altamente qualificados."
         },
         redes: {
@@ -161,24 +161,6 @@ document.addEventListener('DOMContentLoaded', () => {
             tag: "Engenharia Pesada",
             img: "10.jpeg",
             desc: "Construção completa de redes subterrâneas de ponta a ponta, desde a topografia até o acabamento.<br><br>Nossa equipe realiza levantamentos topográficos minuciosos, escavações controladas com escoramento de valas de segurança, assentamento das caixas de passagem e instalação física de subductos e tubulações, recompondo o pavimento com alto padrão de qualidade e respeito às normas regulamentares."
-        },
-        cabos: {
-            title: "Lançamento de Cabos Ópticos",
-            tag: "Telecomunicações",
-            img: "8.jpeg",
-            desc: "Instalação e lançamento de cabos ópticos em rotas subterrâneas e aéreas.<br><br>Nas rotas aéreas, realizamos o correto tensionamento mecânico e espinamento com proteção das fibras. Já nas rotas subterrâneas, executamos o puxamento mecânico ou manual de cabos com monitoramento constante de tração para evitar estresse físico no núcleo óptico."
-        },
-        "infra-optica": {
-            title: "Infraestrutura Óptica",
-            tag: "Telecomunicações",
-            img: "9.jpeg",
-            desc: "Projetos de implantação de redes backbone metropolitanas e de última milha - FTTH/FTTB (Fiber to the Home / Fiber to the Building).<br><br>Planejamos e executamos rotas de alta capacidade, canalizações protegidas, preparação de galerias subterrâneas e anéis ópticos robustos para operadoras de telecomunicações e grandes provedores de internet (ISPs)."
-        },
-        fusao: {
-            title: "Fusão de Fibra Óptica",
-            tag: "Tecnologia e Precisão",
-            img: "15.jpeg",
-            desc: "Emendas de fibra óptica por arco voltaico com alinhamento preciso pelo núcleo da fibra.<br><br>Nossos técnicos de fusão realizam o preparo completo do cabo (decapagem, limpeza química e clivagem milimétrica) e efetuam a fusão garantindo taxas mínimas de atenuação. Realizamos testes com certificação por OTDR (Optical Time-Domain Reflectometer) e Power Meter, gerando relatórios de qualidade."
         },
         mapeamento: {
             title: "Mapeamento Subterrâneo",
@@ -195,26 +177,20 @@ document.addEventListener('DOMContentLoaded', () => {
         caixas: {
             title: "Instalação de Caixas Subterrâneas",
             tag: "Estrutura",
-            img: "11.jpeg",
+            img: "",
             desc: "Instalação e construção de caixas subterrâneas de passagem e emenda em calçadas ou vias públicas.<br><br>A Workdrill efetua a escavação, assentamento de caixa pré-moldada ou moldada in loco de alta resistência mecânica, tampas de ferro fundido padronizadas de acordo com as especificações de cada concessionária, e impermeabilização."
-        },
-        conectorizacao: {
-            title: "Conectorização de Cabos",
-            tag: "Redes e TI",
-            img: "3.jpeg",
-            desc: "Terminação e conexão de cabos ópticos em distribuidores internos ópticos - DIO e caixas de emenda ópticas - CEO.<br><br>Montagem e crimpagem de conectores rápidos e pig-tails. Nossos serviços garantem conexões estáveis para redes de voz, dados de alta velocidade e transmissão de sinal audiovisual corporativo."
         },
         "projetos-tecnicos": {
             title: "Projetos Técnicos",
             tag: "Engenharia de Projetos",
-            img: "4.jpeg",
+            img: "",
             desc: "Modelagem e documentação de engenharia subterrânea.<br><br>Desenvolvemos projetos executivos completos de MND (perfil de furo direcional, cálculo de torque e resistência à tração), aprovações de rotas junto a prefeituras, órgãos estaduais e concessionárias de serviços públicos."
         },
         manutencao: {
             title: "Manutenção de Redes",
             tag: "Suporte Técnico",
-            img: "16.jpeg",
-            desc: "Serviços de manutenção corretiva emergencial (24/7) e preventiva em redes de telecomunicações e infraestrutura subterrânea.<br><br>Dispomos de laboratórios móveis (vans de fusão) equipados para atendimento ágil em caso de rompimentos de cabos ópticos, realocações por interferências em obras públicas e substituição de caixas de passagem danificadas."
+            img: "",
+            desc: "Serviços de manutenção corretiva emergencial (24/7) e preventiva em redes de telecomunicações e infraestrutura subterrânea.<br><br>Dispomos de laboratórios móveis equipados para atendimento ágil, realocações por interferências em obras públicas e substituição de caixas de passagem danificadas."
         }
     };
 
