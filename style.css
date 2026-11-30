@@ -1634,6 +1634,10 @@ a {
     min-height: 480px;
 }
 
+.modal-body-layout.no-image {
+    grid-template-columns: 1fr;
+}
+
 .modal-image {
     background-size: cover;
     background-position: center;

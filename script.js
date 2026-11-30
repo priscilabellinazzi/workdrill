@@ -189,7 +189,7 @@ document.addEventListener('DOMContentLoaded', () => {
         georadar: {
             title: "Georadar - GPR (Ground Penetrating Radar)",
             tag: "Tecnologia Avançada",
-            img: "1.jpeg",
+            img: "",
             desc: "Varredura do solo com GPR (Ground Penetrating Radar) utilizando antenas eletromagnéticas de alta frequência (1 a 1000 MHz).<br><br>O sistema de georadar escaneia o subsolo em profundidades variadas, detectando anomalias geológicas, tubulações plásticas, metálicas e outras interferências ocultas de forma não destrutiva, garantindo precisão milimétrica para o planejamento do furo."
         },
         caixas: {
@@ -233,7 +233,16 @@ document.addEventListener('DOMContentLoaded', () => {
             if (data) {
                 modalTitle.textContent = data.title;
                 modalTag.textContent = data.tag;
-                modalImage.style.backgroundImage = `url('${data.img}')`;
+                const modalBodyLayout = serviceModal.querySelector('.modal-body-layout');
+                if (data.img) {
+                    modalImage.style.backgroundImage = `url('${data.img}')`;
+                    modalImage.style.display = 'block';
+                    if (modalBodyLayout) modalBodyLayout.classList.remove('no-image');
+                } else {
+                    modalImage.style.backgroundImage = 'none';
+                    modalImage.style.display = 'none';
+                    if (modalBodyLayout) modalBodyLayout.classList.add('no-image');
+                }
                 modalDescription.innerHTML = data.desc;
                 
                 serviceModal.classList.add('active');
