@@ -230,9 +230,10 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         redes: {
             title: "Redes Subterrâneas",
-            tag: "Engenharia Pesada",
+            tag: "Engenharia Pesada & Saneamento",
             img: "10.jpeg",
-            desc: "Construção completa de redes subterrâneas de ponta a ponta, desde a topografia até o acabamento.<br><br>Nossa equipe realiza levantamentos topográficos minuciosos, escavações controladas com escoramento de valas de segurança, assentamento das caixas de passagem e instalação física de subductos e tubulações, recompondo o pavimento com alto padrão de qualidade e respeito às normas regulamentares."
+            imgBadge: '<i class="fa-solid fa-camera" style="color: var(--color-primary); margin-right: 6px;"></i><strong>Registro em Campo:</strong> Obra com diâmetro PEAD de 355 mm (Água e Esgoto) para Limpeza do Rio Tietê',
+            desc: "Construção completa de redes subterrâneas de ponta a ponta, desde a topografia até o acabamento definitivo.<br><br><div class=\"modal-highlight-box\"><div class=\"box-title\"><i class=\"fa-solid fa-droplet\"></i> Obra em Destaque — Limpeza do Rio Tietê</div><p>Instalação de tubulação com <strong>Diâmetro PEAD de 355 mm (Água e Esgoto)</strong>. Esse projeto estratégico de grande porte foi executado pela Workdrill para o programa de <strong>Limpeza e Despoluição do Rio Tietê</strong>.</p></div>Nossa equipe realiza levantamentos topográficos minuciosos, escavações controladas com escoramento de valas de segurança, assentamento das caixas de passagem e instalação física de subductos e tubulações, recompondo o pavimento com alto padrão de qualidade e respeito às normas regulamentares e ambientais."
         },
         mapeamento: {
             title: "Mapeamento Subterrâneo",
@@ -282,14 +283,24 @@ document.addEventListener('DOMContentLoaded', () => {
                 modalTitle.textContent = data.title;
                 modalTag.textContent = data.tag;
                 const modalBodyLayout = serviceModal.querySelector('.modal-body-layout');
+                const modalImageBadge = document.getElementById('modalImageBadge');
                 if (data.img) {
                     modalImage.style.backgroundImage = `url('${data.img}')`;
                     modalImage.style.display = 'block';
                     if (modalBodyLayout) modalBodyLayout.classList.remove('no-image');
+                    if (modalImageBadge) {
+                        if (data.imgBadge) {
+                            modalImageBadge.innerHTML = data.imgBadge;
+                            modalImageBadge.style.display = 'block';
+                        } else {
+                            modalImageBadge.style.display = 'none';
+                        }
+                    }
                 } else {
                     modalImage.style.backgroundImage = 'none';
                     modalImage.style.display = 'none';
                     if (modalBodyLayout) modalBodyLayout.classList.add('no-image');
+                    if (modalImageBadge) modalImageBadge.style.display = 'none';
                 }
                 modalDescription.innerHTML = data.desc;
                 

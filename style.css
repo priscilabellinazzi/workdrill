@@ -1730,7 +1730,27 @@ a {
 .modal-image {
     background-size: cover;
     background-position: center;
-    filter: brightness(0.85);
+    filter: brightness(0.9);
+    position: relative;
+}
+
+.modal-image-badge {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    right: 1.5rem;
+    background: rgba(10, 14, 12, 0.92);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 230, 118, 0.35);
+    border-left: 3px solid var(--color-primary);
+    padding: 0.85rem 1.1rem;
+    border-radius: 6px;
+    color: #ffffff;
+    font-size: 0.82rem;
+    line-height: 1.45;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    display: none;
 }
 
 .modal-info {
@@ -1759,6 +1779,33 @@ a {
     color: var(--color-text-muted);
     font-size: 0.95rem;
     margin-bottom: 2.5rem;
+    line-height: 1.7;
+}
+
+.modal-highlight-box {
+    background: rgba(0, 230, 118, 0.08);
+    border: 1px solid rgba(0, 230, 118, 0.25);
+    border-left: 4px solid var(--color-primary);
+    padding: 1.1rem 1.3rem;
+    border-radius: 6px;
+    margin: 1.3rem 0;
+}
+
+.modal-highlight-box .box-title {
+    color: var(--color-primary);
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+}
+
+.modal-highlight-box p {
+    margin: 0;
+    color: #f0f0f0;
+    font-size: 0.92rem;
+    line-height: 1.55;
 }
 
 .modal-actions {
