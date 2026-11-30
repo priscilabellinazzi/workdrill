@@ -31,9 +31,6 @@
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Leaflet.js Map CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
-    
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css?v=1.2">
 </head>
@@ -138,7 +135,8 @@
         <section id="home" class="hero-section">
             <div class="hero-bg-slider">
                 <!-- Fotos reais limpas da frota e maquinários Workdrill -->
-                <div class="hero-slide active" style="background-image: url('7.jpeg')"></div>
+                <div class="hero-slide active" style="background-image: url('frota-workdrill.jpg')"></div>
+                <div class="hero-slide" style="background-image: url('7.jpeg')"></div>
                 <div class="hero-slide" style="background-image: url('16.jpeg')"></div>
                 <div class="hero-slide" style="background-image: url('3.jpeg')"></div>
                 <div class="hero-slide" style="background-image: url('6.jpeg')"></div>
@@ -240,11 +238,11 @@
                     
                     <div class="about-visual reveal-right">
                         <div class="img-frame">
-                            <!-- Real image of office structure -->
-                            <img src="4.jpeg" alt="Escritório corporativo da Workdrill" class="about-img">
+                            <!-- Real image of fleet and yard structure -->
+                            <img src="frota-workdrill.jpg" alt="Frota própria de caminhões, perfuratrizes e maquinários pesados da Workdrill" class="about-img">
                             <div class="visual-badge">
-                                <span class="badge-num">BR</span>
-                                <span class="badge-txt">Atuação em todo o Brasil</span>
+                                <span class="badge-num">100%</span>
+                                <span class="badge-txt">Frota e Maquinário Próprio</span>
                             </div>
                         </div>
                     </div>
@@ -383,7 +381,7 @@
                     
                     <!-- Service 7 -->
                     <div class="service-card reveal-fade-up" data-service="projetos-tecnicos">
-                        <div class="card-bg" style="background: linear-gradient(135deg, rgba(0, 230, 118, 0.05) 0%, rgba(26, 34, 31, 0.95) 100%);"></div>
+                        <div class="card-bg" style="background-image: url('projetos-tecnicos.jpg')"></div>
                         <div class="card-content">
                             <div class="card-icon"><i class="fa-solid fa-file-signature"></i></div>
                             <h3>Projetos Técnicos</h3>
@@ -425,7 +423,19 @@
                 
                 <!-- Masonry Gallery -->
                 <div class="gallery-grid reveal-fade-up">
-                    <!-- Item 1 - Perfuratriz -->
+                    <!-- Item 1 - Frota Geral -->
+                    <div class="gallery-item frota" data-src="frota-workdrill.jpg">
+                        <img src="frota-workdrill.jpg" alt="Hangar operacional e frota pesada própria Workdrill">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <span>Frota & Hangar</span>
+                                <h4>Hangar Operacional & Frota Pesada</h4>
+                            </div>
+                            <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 - Perfuratriz -->
                     <div class="gallery-item perfuratrizes" data-src="15.jpeg">
                         <img src="15.jpeg" alt="Perfuratriz MND de alta performance no galpão">
                         <div class="gallery-overlay">
@@ -437,7 +447,7 @@
                         </div>
                     </div>
                     
-                    <!-- Item 2 - Frota -->
+                    <!-- Item 3 - Frota -->
                     <div class="gallery-item frota" data-src="7.jpeg">
                         <img src="7.jpeg" alt="Caminhão Mercedes Workdrill transportando perfuratriz">
                         <div class="gallery-overlay">
@@ -449,7 +459,7 @@
                         </div>
                     </div>
                     
-                    <!-- Item 3 - Perfuratriz -->
+                    <!-- Item 4 - Perfuratriz -->
                     <div class="gallery-item perfuratrizes" data-src="16.jpeg">
                         <img src="16.jpeg" alt="Perfuratriz amarela XCMG XZ230E no galpão">
                         <div class="gallery-overlay">
@@ -460,20 +470,32 @@
                             <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                         </div>
                     </div>
-                    
-                    <!-- Item 4 - Sede -->
-                    <div class="gallery-item sede" data-src="4.jpeg">
-                        <img src="4.jpeg" alt="Escritório interno corporativo">
+
+                    <!-- Item 5 - Sede Projetos -->
+                    <div class="gallery-item sede" data-src="projetos-tecnicos.jpg">
+                        <img src="projetos-tecnicos.jpg" alt="Mesa de engenharia e análise de projetos técnicos executivos">
                         <div class="gallery-overlay">
                             <div class="gallery-info">
-                                <span>Sede</span>
-                                <h4>Escritório Corporativo</h4>
+                                <span>Engenharia</span>
+                                <h4>Mesa de Análise de Projetos Técnicos</h4>
+                            </div>
+                            <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 - Equipe Escritório -->
+                    <div class="gallery-item sede" data-src="equipe-escritorio.jpg">
+                        <img src="equipe-escritorio.jpg" alt="Corpo técnico e engenharia corporativa Workdrill">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <span>Corpo Técnico</span>
+                                <h4>Engenharia & Planejamento Integrado</h4>
                             </div>
                             <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                         </div>
                     </div>
                     
-                    <!-- Item 5 - Perfuratriz -->
+                    <!-- Item 7 - Perfuratriz -->
                     <div class="gallery-item perfuratrizes" data-src="14.jpeg">
                         <img src="14.jpeg" alt="Equipamento de perfuração no hangar">
                         <div class="gallery-overlay">
@@ -485,7 +507,7 @@
                         </div>
                     </div>
                     
-                    <!-- Item 6 - Frota -->
+                    <!-- Item 8 - Frota -->
                     <div class="gallery-item frota" data-src="6.jpeg">
                         <img src="6.jpeg" alt="Mobilização de maquinário em prancha de transporte">
                         <div class="gallery-overlay">
@@ -497,13 +519,61 @@
                         </div>
                     </div>
 
-                    <!-- Item 7 - Operação Real -->
+                    <!-- Item 9 - Engenheiro Projetos -->
+                    <div class="gallery-item sede" data-src="engenheiro-projetos.jpg">
+                        <img src="engenheiro-projetos.jpg" alt="Engenheiro analisando plantas e compatibilização de rotas">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <span>Projetos</span>
+                                <h4>Compatibilização de Plantas e Traçados</h4>
+                            </div>
+                            <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- Item 10 - Diretoria -->
+                    <div class="gallery-item sede" data-src="diretoria-escritorio.jpg">
+                        <img src="diretoria-escritorio.jpg" alt="Diretoria e gestão operacional de contratos">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <span>Gestão</span>
+                                <h4>Diretoria & Gestão de Contratos</h4>
+                            </div>
+                            <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- Item 11 - Sede Corredor -->
+                    <div class="gallery-item sede" data-src="sede-corredor.jpg">
+                        <img src="sede-corredor.jpg" alt="Instalações corporativas e recepção da sede Workdrill">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <span>Instalações</span>
+                                <h4>Instalações Corporativas da Sede</h4>
+                            </div>
+                            <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- Item 12 - Operação Real Campo -->
                     <div class="gallery-item perfuratrizes" data-src="5.jpeg">
                         <img src="5.jpeg" alt="Instalação de rede subterrânea no condomínio logístico GLP Bandeirantes">
                         <div class="gallery-overlay">
                             <div class="gallery-info">
                                 <span>Operação</span>
                                 <h4>GLP Bandeirantes - Rod. Edgar Máximo Zambotto</h4>
+                            </div>
+                            <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                        </div>
+                    </div>
+
+                    <!-- Item 13 - Base Operacional Aérea -->
+                    <div class="gallery-item sede" data-src="mapa-workdrill.jpg">
+                        <img src="mapa-workdrill.jpg" alt="Vista aérea da sede operacional e armazenamento Workdrill em Embu das Artes">
+                        <div class="gallery-overlay">
+                            <div class="gallery-info">
+                                <span>Base Operacional</span>
+                                <h4>Base Operacional & Pátio de Armazenamento</h4>
                             </div>
                             <div class="gallery-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
                         </div>
@@ -676,12 +746,32 @@
                                     <strong>joelsonvieira@workdrill.com.br</strong>
                                 </div>
                             </a>
+                            
+                            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Rosana,+569+-+%C3%81gua+Espraiada,+Embu+das+Artes+-+SP,+06833-350" target="_blank" rel="noopener noreferrer" class="contact-item">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span>Base Operacional</span>
+                                    <strong>Av. Rosana, 569 — Embu das Artes / SP</strong>
+                                </div>
+                            </a>
                         </div>
                         
-                        <!-- Styled Map Container Leaflet.js -->
-                        <div class="map-wrapper">
-                            <div class="map-overlay-title">Atendimento Nacional</div>
-                            <div id="map"></div>
+                        <!-- Base Operacional e Localização no Google Maps -->
+                        <div class="map-wrapper location-interactive-card">
+                            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Rosana,+569+-+%C3%81gua+Espraiada,+Embu+das+Artes+-+SP,+06833-350" target="_blank" rel="noopener noreferrer" class="location-map-link" title="Clique para abrir a localização exata da Workdrill no Google Maps">
+                                <div class="location-map-img" style="background-image: url('mapa-workdrill.jpg');"></div>
+                                <div class="location-map-badge">
+                                    <div class="badge-status-dot"></div>
+                                    <div class="badge-text">
+                                        <strong>Base Operacional & Matriz Workdrill</strong>
+                                        <span>Av. Rosana, 569 — Água Espraiada, Embu das Artes - SP</span>
+                                    </div>
+                                </div>
+                                <div class="location-map-overlay">
+                                    <span class="map-cta"><i class="fa-solid fa-diamond-turn-right"></i> Ver no Google Maps</span>
+                                    <span class="map-hint"><i class="fa-solid fa-arrow-up-right-from-square"></i> Traçar Rota</span>
+                                </div>
+                            </a>
                         </div>
                     </div>
                     
@@ -787,7 +877,7 @@
                 <h4>Contatos Oficiais</h4>
                 <p><i class="fa-solid fa-envelope"></i> joelsonvieira@workdrill.com.br</p>
                 <p><i class="fa-solid fa-phone"></i> (11) 4321-0036</p>
-                <p><i class="fa-solid fa-location-dot"></i> Brasil</p>
+                <p><a href="https://www.google.com/maps/search/?api=1&query=Av.+Rosana,+569+-+%C3%81gua+Espraiada,+Embu+das+Artes+-+SP,+06833-350" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><i class="fa-solid fa-location-dot" style="color: var(--color-primary); margin-right: 6px;"></i> Av. Rosana, 569 — Embu das Artes - SP</a></p>
             </div>
         </div>
         
@@ -836,9 +926,6 @@
         </div>
     </div>
 
-    <!-- Leaflet.js Script -->
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-    
     <!-- Custom JS -->
     <script src="script.js"></script>
 </body>

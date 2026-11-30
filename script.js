@@ -256,7 +256,8 @@ document.addEventListener('DOMContentLoaded', () => {
         "projetos-tecnicos": {
             title: "Projetos Técnicos",
             tag: "Engenharia de Projetos",
-            img: "",
+            img: "projetos-tecnicos.jpg",
+            imgBadge: '<i class="fa-solid fa-compass-drafting" style="color: var(--color-primary); margin-right: 6px;"></i><strong>Engenharia Executiva:</strong> Plantas, perfis de furo MND e compatibilização técnica',
             desc: "Modelagem e documentação de engenharia subterrânea.<br><br>Desenvolvemos projetos executivos completos de MND (perfil de furo direcional, cálculo de torque e resistência à tração), aprovações de rotas junto a prefeituras, órgãos estaduais e concessionárias de serviços públicos."
         },
         manutencao: {
@@ -453,91 +454,17 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /* ==========================================
-       11. LEAFLET MAP DYNAMIC INITIALIZATION (DARK MAP)
+       11. WORKDRILL LOCATION MAP INTERACTION (GOOGLE MAPS)
        ========================================== */
-    const mapContainer = document.getElementById('map');
-    
-    if (mapContainer) {
-        // Central São Paulo coordinates
-        const map = L.map('map', {
-            center: [-14.235, -51.9253], // Brazil center
-            zoom: 4,
-            scrollWheelZoom: false
+    const locationMapCard = document.querySelector('.location-interactive-card');
+    if (locationMapCard) {
+        locationMapCard.addEventListener('click', (e) => {
+            // Garante abertura da localização exata da Workdrill no Google Maps caso não clique diretamente no link
+            if (!e.target.closest('a')) {
+                const mapsUrl = "https://www.google.com/maps/search/?api=1&query=Av.+Rosana,+569+-+%C3%81gua+Espraiada,+Embu+das+Artes+-+SP,+06833-350";
+                window.open(mapsUrl, '_blank', 'noopener,noreferrer');
+            }
         });
-
-        // Add CartoDB Dark Matter map tile provider
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-            attribution: '&copy; CartoDB &copy; OpenStreetMap contributors',
-            subdomains: 'abcd',
-            maxZoom: 20
-        }).addTo(map);
-
-        // Custom pulsing dot icon using Leaflet DivIcon
-        const customPulsingIcon = L.divIcon({
-            className: 'custom-pulsing-marker',
-            html: '<div class="pulsing-core"></div><div class="pulsing-ring"></div>',
-            iconSize: [20, 20],
-            iconAnchor: [10, 10]
-        });
-
-        // Key Workdrill operational spots (from PDF & photos coordinates)
-        const spots = [
-            { name: "São Paulo, SP", coords: [-23.5505, -46.6333], desc: "Operação real MND (Método Não Destrutivo) em grande centro urbano." },
-            { name: "Rio de Janeiro, RJ", coords: [-22.9068, -43.1729], desc: "Obras de Redes Subterrâneas e expansão de infraestrutura." },
-            { name: "Belo Horizonte, MG", coords: [-19.9167, -43.9345], desc: "Lançamento de dutos PEAD (Polietileno de Alta Densidade) e travessia subterrânea." },
-            { name: "Curitiba, PR", coords: [-25.4284, -49.2733], desc: "Perfuração direcional e implantação de redes de fibra." },
-            { name: "Brasília, DF", coords: [-15.7942, -47.8822], desc: "Projetos técnicos e mapeamento de redes críticas." }
-        ];
-
-        spots.forEach(spot => {
-            const marker = L.marker(spot.coords, { icon: customPulsingIcon }).addTo(map);
-            marker.bindPopup(`
-                <div style="padding: 0.5rem;">
-                    <h5 style="color: var(--color-primary); font-family: var(--font-headers); font-weight: 600; margin-bottom: 0.25rem;">${spot.name}</h5>
-                    <p style="font-size: 0.85rem; color: #ccc; margin: 0; line-height: 1.4;">${spot.desc}</p>
-                </div>
-            `);
-        });
-
-        // CSS styles for custom pulsing marker
-        const style = document.createElement('style');
-        style.innerHTML = `
-            .custom-pulsing-marker {
-                position: relative;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-            }
-            .pulsing-core {
-                width: 10px;
-                height: 10px;
-                background-color: var(--color-primary);
-                border-radius: 50%;
-                z-index: 2;
-                box-shadow: 0 0 10px var(--color-primary);
-            }
-            .pulsing-ring {
-                position: absolute;
-                width: 24px;
-                height: 24px;
-                border: 2px solid var(--color-primary);
-                border-radius: 50%;
-                z-index: 1;
-                opacity: 0;
-                animation: markerPulse 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
-            }
-            @keyframes markerPulse {
-                0% {
-                    transform: scale(0.4);
-                    opacity: 0.8;
-                }
-                100% {
-                    transform: scale(1.5);
-                    opacity: 0;
-                }
-            }
-        `;
-        document.head.appendChild(style);
     }
 
     /* ==========================================
