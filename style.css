@@ -708,7 +708,19 @@ a {
 }
 
 .stat-item {
-    text-align: left;
+    flex: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.stat-value {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    text-align: center;
 }
 
 .stat-number {
@@ -732,7 +744,10 @@ a {
     color: var(--color-text-muted);
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    margin-top: 0.5rem;
+    margin-top: 0.6rem;
+    text-align: center;
+    max-width: 220px;
+    line-height: 1.35;
 }
 
 /* REVEAL ANIMATIONS */
@@ -2227,8 +2242,10 @@ a {
         display: none;
     }
     .stat-item {
-        flex: 0 0 180px;
+        flex: 0 0 190px;
         scroll-snap-align: start;
+        text-align: center;
+        align-items: center;
     }
     
     .timeline::before {
