@@ -547,8 +547,7 @@ a {
 }
 
 /* Enquadramento customizado da frota: proporção equilibrada para exibir caminhões E carros */
-.hero-slide.slide-frota,
-.hero-slide:first-child {
+.hero-slide.slide-frota {
     background-position: center 62% !important;
 }
 
@@ -557,8 +556,7 @@ a {
     animation: kenburns 15s linear infinite;
 }
 
-.hero-slide.slide-frota.active,
-.hero-slide:first-child.active {
+.hero-slide.slide-frota.active {
     animation: kenburnsFleet 15s linear infinite;
 }
 
