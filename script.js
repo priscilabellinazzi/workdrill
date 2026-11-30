@@ -156,6 +156,18 @@ document.addEventListener('DOMContentLoaded', () => {
             img: "",
             desc: "Instalação de dutos plásticos e metálicos utilizando métodos destrutivos (MD) e não destrutivos (MND).<br><br>Atendemos integralmente concessionárias dos setores de telecomunicações, saneamento básico, gás canalizado e distribuição elétrica. Nossos serviços englobam a preparação da vala, o assentamento seguro e a execução de soldagem PEAD (Polietileno de Alta Densidade) por termofusão e eletrofusão por profissionais altamente qualificados."
         },
+        termofusao: {
+            title: "Termofusão (PEAD)",
+            tag: "Soldagem e Tubulações",
+            img: "",
+            desc: "A soldagem por termofusão (ou solda de topo) é o método normatizado mais seguro e resistente para a união de tubulações e conexões de PEAD (Polietileno de Alta Densidade) em obras de engenharia subterrânea.<br><br>O processo consiste no alinhamento rigoroso e faceamento das extremidades dos tubos, seguido pelo aquecimento controlado por uma placa térmica a temperaturas reguladas (cerca de 200°C a 220°C). Ao atingir a temperatura e pressão ideais de plastificação, a placa é retirada e as extremidades são comprimidas sob pressão hidráulica calibrada, promovendo uma fusão molecular contínua.<br><br><strong>Principais Vantagens:</strong><br>• Estanqueidade absoluta (zero risco de vazamento);<br>• Resistência mecânica e à tração igual ou superior à do próprio tubo;<br>• Total imunidade à corrosão química, abrasão e incrustações;<br>• Indispensável para adutoras de água, emissários de esgoto, gasodutos e travessias pelo método MND."
+        },
+        eletrofusao: {
+            title: "Eletrofusão",
+            tag: "Tecnologia e Precisão",
+            img: "",
+            desc: "A soldagem por eletrofusão é um método de alta tecnologia para união de tubos e conexões de PEAD (PE80 e PE100) através de conexões eletrossoldáveis que contêm resistências elétricas internas embutidas (luvas, curvas, tês e selas de derivação).<br><br>As superfícies externas dos tubos passam por raspagem técnica para remoção da camada oxidada e são acopladas à conexão. Uma máquina de eletrofusão computadorizada aplica corrente elétrica precisa através de leitura de código de barras, aquecendo as resistências internas que fundem o polietileno de forma homogênea e automatizada.<br><br><strong>Principais Vantagens:</strong><br>• Perfeita para instalação em valas estreitas ou locais de difícil acesso onde máquinas de termofusão não têm espaço operacional;<br>• Permite derivações em redes sob carga (selas de tomada) sem interrupção do fluxo;<br>• Alta confiabilidade com rastreabilidade digital de parâmetros da solda;<br>• Amplamente empregada em redes de distribuição de gás canalizado, saneamento e redes industriais pressurizadas."
+        },
         redes: {
             title: "Redes Subterrâneas",
             tag: "Engenharia Pesada",
@@ -165,7 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
         mapeamento: {
             title: "Mapeamento Subterrâneo",
             tag: "Prevenção e Engenharia",
-            img: "12.jpeg",
+            img: "",
             desc: "Localização precisa de interferências no subsolo antes da execução de perfurações.<br><br>Realizamos a detecção de dutos de gás, cabos elétricos energizados, redes de esgoto e galerias de água pluvial. Fornecemos plantas técnicas detalhadas e marcações na superfície para orientar com total segurança as equipes de perfuração."
         },
         georadar: {
