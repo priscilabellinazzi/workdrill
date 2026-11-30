@@ -134,28 +134,48 @@
     <!-- MAIN CONTENT -->
     <main>
         
-        <!-- HERO SECTION -->
+        <!-- HERO SECTION: FULLSCREEN PHOTO SHOWCASE -->
         <section id="home" class="hero-section">
             <div class="hero-bg-slider">
-                <!-- Real Workdrill images used here as background slides -->
+                <!-- Fotos reais limpas da frota e maquinários Workdrill -->
                 <div class="hero-slide active" style="background-image: url('7.jpeg')"></div>
+                <div class="hero-slide" style="background-image: url('16.jpeg')"></div>
                 <div class="hero-slide" style="background-image: url('3.jpeg')"></div>
                 <div class="hero-slide" style="background-image: url('6.jpeg')"></div>
+                <div class="hero-slide" style="background-image: url('15.jpeg')"></div>
+                <div class="hero-slide" style="background-image: url('5.jpeg')"></div>
             </div>
             
             <div class="hero-overlay"></div>
             
-            <div class="hero-content container">
-                <span class="hero-badge reveal-fade"><i class="fa-solid fa-helmet-safety"></i> Engenharia Pesada Subterrânea</span>
-                <h1 class="hero-title reveal-fade-up">
-                    Especialistas em Construção de <span class="text-gradient">Redes Subterrâneas</span> e Engenharia de Alta Performance
-                </h1>
-                <p class="hero-subtitle reveal-fade-up">
-                    Soluções completas de engenharia subterrânea com Perfuração Horizontal Dirigida - MND (Método Não Destrutivo), infraestrutura óptica e redes de telecomunicação, pautadas em rigor técnico e total segurança operacional.
-                </p>
-                <div class="hero-ctas reveal-fade-up">
-                    <a href="#servicos" class="btn btn-primary btn-lg">Conheça Nossos Serviços</a>
-                    <a href="#contato" class="btn btn-secondary btn-lg">Fale com um Especialista <i class="fa-solid fa-chevron-right"></i></a>
+            <!-- Controles do Slider de Fotos -->
+            <button id="heroPrev" class="hero-nav-btn prev" aria-label="Foto anterior"><i class="fa-solid fa-chevron-left"></i></button>
+            <button id="heroNext" class="hero-nav-btn next" aria-label="Próxima foto"><i class="fa-solid fa-chevron-right"></i></button>
+            
+            <div class="hero-slider-footer">
+                <div class="hero-slider-dots" id="heroDots"></div>
+                <a href="#apresentacao" class="hero-scroll-btn" aria-label="Rolar para explorar">
+                    <span>Role para explorar</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE APRESENTAÇÃO / DESTAQUE INSTITUCIONAL -->
+        <section id="apresentacao" class="section-padding intro-section bg-secondary">
+            <div class="container">
+                <div class="intro-content text-center reveal-fade-up">
+                    <span class="hero-badge"><i class="fa-solid fa-helmet-safety"></i> Engenharia Pesada Subterrânea</span>
+                    <h1 class="section-title intro-title">
+                        Especialistas em Construção de <span class="text-gradient">Redes Subterrâneas</span> e Engenharia de Alta Performance
+                    </h1>
+                    <p class="section-desc intro-desc">
+                        Soluções completas de engenharia subterrânea com Perfuração Horizontal Dirigida - MND (Método Não Destrutivo), tubulações e redes subterrâneas para telecomunicações, energia e saneamento, pautadas em rigor técnico e total segurança operacional.
+                    </p>
+                    <div class="intro-ctas">
+                        <a href="#servicos" class="btn btn-primary btn-lg">Conheça Nossos Serviços</a>
+                        <a href="#contato" class="btn btn-secondary btn-lg">Fale com um Especialista <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
                 </div>
             </div>
             

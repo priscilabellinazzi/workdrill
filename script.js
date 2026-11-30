@@ -71,19 +71,79 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     /* ==========================================
-       4. HERO BACKGROUND SLIDER
+       4. HERO PHOTO SHOWCASE SLIDER
        ========================================== */
     const heroSlides = document.querySelectorAll('.hero-slide');
-    let currentSlide = 0;
-    
-    function nextHeroSlide() {
-        heroSlides[currentSlide].classList.remove('active');
-        currentSlide = (currentSlide + 1) % heroSlides.length;
-        heroSlides[currentSlide].classList.add('active');
+    const heroDotsContainer = document.getElementById('heroDots');
+    const heroPrevBtn = document.getElementById('heroPrev');
+    const heroNextBtn = document.getElementById('heroNext');
+    let currentHeroSlide = 0;
+    let heroSliderTimer = null;
+
+    if (heroSlides.length > 0) {
+        // Gera as bolinhas de navegação dinamicamente
+        if (heroDotsContainer) {
+            heroDotsContainer.innerHTML = '';
+            heroSlides.forEach((_, idx) => {
+                const dot = document.createElement('div');
+                dot.className = `hero-slider-dot ${idx === 0 ? 'active' : ''}`;
+                dot.setAttribute('aria-label', `Foto ${idx + 1}`);
+                dot.addEventListener('click', () => {
+                    goToHeroSlide(idx);
+                    resetHeroTimer();
+                });
+                heroDotsContainer.appendChild(dot);
+            });
+        }
+
+        function updateHeroSlider(newIndex) {
+            heroSlides[currentHeroSlide].classList.remove('active');
+            const dots = heroDotsContainer ? heroDotsContainer.querySelectorAll('.hero-slider-dot') : [];
+            if (dots[currentHeroSlide]) dots[currentHeroSlide].classList.remove('active');
+
+            currentHeroSlide = newIndex;
+
+            heroSlides[currentHeroSlide].classList.add('active');
+            if (dots[currentHeroSlide]) dots[currentHeroSlide].classList.add('active');
+        }
+
+        function nextHeroSlide() {
+            const nextIdx = (currentHeroSlide + 1) % heroSlides.length;
+            updateHeroSlider(nextIdx);
+        }
+
+        function prevHeroSlide() {
+            const prevIdx = (currentHeroSlide - 1 + heroSlides.length) % heroSlides.length;
+            updateHeroSlider(prevIdx);
+        }
+
+        function goToHeroSlide(idx) {
+            if (idx === currentHeroSlide) return;
+            updateHeroSlider(idx);
+        }
+
+        function resetHeroTimer() {
+            if (heroSliderTimer) clearInterval(heroSliderTimer);
+            heroSliderTimer = setInterval(nextHeroSlide, 4500);
+        }
+
+        if (heroNextBtn) {
+            heroNextBtn.addEventListener('click', () => {
+                nextHeroSlide();
+                resetHeroTimer();
+            });
+        }
+
+        if (heroPrevBtn) {
+            heroPrevBtn.addEventListener('click', () => {
+                prevHeroSlide();
+                resetHeroTimer();
+            });
+        }
+
+        // Inicia rotação automática
+        resetHeroTimer();
     }
-    
-    // Rotate every 6 seconds
-    setInterval(nextHeroSlide, 6000);
 
     /* ==========================================
        5. COUNTER / STATISTICS ANIMATION
