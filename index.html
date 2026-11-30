@@ -32,7 +32,23 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css?v=3.3">
+    <link rel="stylesheet" href="style.css?v=4.0">
+    <style>
+        /* Força as bolinhas do carrossel principal a serem perfeitamente redondas */
+        .hero-slider-dot,
+        .hero-slider-dot.active {
+            width: 12px !important;
+            height: 12px !important;
+            border-radius: 50% !important;
+            flex-shrink: 0 !important;
+        }
+        .hero-slider-dot.active {
+            background: #00e676 !important;
+            border-color: #00e676 !important;
+            transform: scale(1.25) !important;
+            box-shadow: 0 0 12px #00e676 !important;
+        }
+    </style>
 </head>
 <body>
 
@@ -897,6 +913,6 @@
     </div>
 
     <!-- Custom JS -->
-    <script src="script.js?v=3.0"></script>
+    <script src="script.js?v=4.0"></script>
 </body>
 </html>

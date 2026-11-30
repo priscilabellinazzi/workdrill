@@ -612,20 +612,20 @@ a {
     align-items: center;
 }
 .hero-slider-dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
     background: rgba(255, 255, 255, 0.3);
     border: 1px solid rgba(255, 255, 255, 0.6);
     cursor: pointer;
     transition: var(--transition-smooth);
 }
 .hero-slider-dot.active {
-    background: var(--color-primary);
-    border-color: var(--color-primary);
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
+    background: var(--color-primary) !important;
+    border-color: var(--color-primary) !important;
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
     transform: scale(1.25);
     box-shadow: 0 0 12px var(--color-primary);
 }

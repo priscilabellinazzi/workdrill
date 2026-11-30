@@ -88,6 +88,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 const dot = document.createElement('div');
                 dot.className = `hero-slider-dot ${idx === 0 ? 'active' : ''}`;
                 dot.setAttribute('aria-label', `Foto ${idx + 1}`);
+                dot.style.setProperty('width', '12px', 'important');
+                dot.style.setProperty('height', '12px', 'important');
+                dot.style.setProperty('border-radius', '50%', 'important');
                 dot.addEventListener('click', () => {
                     goToHeroSlide(idx);
                     resetHeroTimer();
@@ -99,12 +102,22 @@ document.addEventListener('DOMContentLoaded', () => {
         function updateHeroSlider(newIndex) {
             heroSlides[currentHeroSlide].classList.remove('active');
             const dots = heroDotsContainer ? heroDotsContainer.querySelectorAll('.hero-slider-dot') : [];
-            if (dots[currentHeroSlide]) dots[currentHeroSlide].classList.remove('active');
+            if (dots[currentHeroSlide]) {
+                dots[currentHeroSlide].classList.remove('active');
+                dots[currentHeroSlide].style.setProperty('width', '12px', 'important');
+                dots[currentHeroSlide].style.setProperty('height', '12px', 'important');
+                dots[currentHeroSlide].style.setProperty('border-radius', '50%', 'important');
+            }
 
             currentHeroSlide = newIndex;
 
             heroSlides[currentHeroSlide].classList.add('active');
-            if (dots[currentHeroSlide]) dots[currentHeroSlide].classList.add('active');
+            if (dots[currentHeroSlide]) {
+                dots[currentHeroSlide].classList.add('active');
+                dots[currentHeroSlide].style.setProperty('width', '12px', 'important');
+                dots[currentHeroSlide].style.setProperty('height', '12px', 'important');
+                dots[currentHeroSlide].style.setProperty('border-radius', '50%', 'important');
+            }
         }
 
         function nextHeroSlide() {
