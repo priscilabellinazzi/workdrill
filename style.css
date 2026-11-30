@@ -784,31 +784,58 @@ a {
     justify-content: center;
 }
 
+.about-info .section-desc {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #c9d1d9;
+    text-align: justify;
+    text-justify: inter-word;
+    margin-bottom: 2rem;
+}
+
+.about-info .section-desc strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
 .features-list {
     display: flex;
     flex-direction: column;
-    gap: 1.8rem;
+    gap: 1.25rem;
 }
 
 .feature-item-inline {
     display: flex;
-    gap: 1.5rem;
+    gap: 1.25rem;
+    align-items: flex-start;
+    padding: 1.25rem 1.4rem;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 8px;
+    transition: var(--transition-smooth);
+}
+
+.feature-item-inline:hover {
+    background: rgba(0, 230, 118, 0.03);
+    border-color: rgba(0, 230, 118, 0.3);
+    transform: translateX(4px);
 }
 
 .feature-icon {
     flex-shrink: 0;
-    width: 50px;
-    height: 50px;
-    border-radius: 4px;
-    background-color: var(--bg-tertiary);
-    border: 1px solid var(--border-glass);
+    width: 48px;
+    height: 48px;
+    border-radius: 6px;
+    background-color: rgba(0, 230, 118, 0.08);
+    border: 1px solid rgba(0, 230, 118, 0.25);
     color: var(--color-primary);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.3rem;
+    font-size: 1.25rem;
     transition: var(--transition-fast);
 }
+
 .feature-item-inline:hover .feature-icon {
     background-color: var(--color-primary);
     color: var(--bg-primary);
@@ -816,13 +843,24 @@ a {
 }
 
 .feature-item-inline h3 {
-    font-size: 1.2rem;
-    margin-bottom: 0.25rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 0.35rem;
 }
 
 .feature-item-inline p {
-    font-size: 0.95rem;
+    font-size: 0.92rem;
     color: var(--color-text-muted);
+    line-height: 1.65;
+    text-align: justify;
+    text-justify: inter-word;
+    margin: 0;
+}
+
+.feature-item-inline p strong {
+    color: #ffffff;
+    font-weight: 600;
 }
 
 .about-visual {
